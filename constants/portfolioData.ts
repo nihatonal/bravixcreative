@@ -73,12 +73,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1001",
       slug: "apartment-hotel-website-and-admin-panel",
 
-      title:
-        "Hotel Website with Admin Panel & Booking System | Bravix Creative",
+      title: "Hotel Website with Admin Panel & Booking System",
       shortDescription:
         "Custom hotel website with reservation-focused landing page, Google Calendar sync, and admin panel for availability & rate management. Built with React & Node.js.",
 
-      seoTitle: "Apartment Hotel Website & Admin Panel",
+      seoTitle: "Apartment Hotel Website & Admin Panel | Bravix Creative",
       seoDescription:
         "Modern hotel website and admin panel developed for Monihomes. Professional solution with React, Node.js, and Google Calendar integration.",
       keywords: [
@@ -164,12 +163,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1002",
       slug: "vineyard-investment-website",
 
-      title:
-        "Bilingual Investment Website for Vineyard Company | Bravix Creative",
+      title: "Bilingual Investment Website for Vineyard Company",
       shortDescription:
         "Fast, bilingual corporate website built with React and i18next. Designed to attract local and international investors with a trustworthy brand image and clear content.",
 
-      seoTitle: "Vineyard Investment Website",
+      seoTitle: "Vineyard Investment Website | Bravix Creative",
       seoDescription:
         "Modern, fast, bilingual website for a vineyard investment company in Konya. Optimized solution with React and i18next.",
       keywords: [
@@ -243,11 +241,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1003",
       slug: "the-glass-hut-cabin-website",
 
-      title: "Glamping Cabin Website with Booking & FAQ | Bravix Creative",
+      title: "Glamping Cabin Website with Booking & FAQ",
       shortDescription:
         "Immersive single-page React website for a glass cabin glamping experience. Features booking section, FAQ, full-screen visuals, and smooth animations via Framer Motion.",
 
-      seoTitle: "The Glass Hut – Glamping Cabin Website",
+      seoTitle: "The Glass Hut – Glamping Cabin Website | Bravix Creative",
       seoDescription:
         "Single-page promotional website for a glass cabin with nature-immersive glamping experience. Easy booking and information access.",
       keywords: [
@@ -327,12 +325,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1004",
       slug: "mindfulness-app-landing-page",
 
-      title:
-        "Mindfulness App Landing Page with Breathing Animation | Bravix Creative",
+      title: "Mindfulness App Landing Page with Breathing Animation",
       shortDescription:
         "Calm, conversion-focused React landing page for ZenMind. Features interactive breathing animation, pricing, user reviews, and mobile-first design with Lottie & Framer Motion.",
 
-      seoTitle: "Mindfulness App Landing Page",
+      seoTitle: "Mindfulness App Landing Page | Bravix Creative",
       seoDescription:
         "Single-page ZenMind landing page with calming design, interactive breathing animation, and mobile-friendly experience.",
       keywords: [
@@ -412,11 +409,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1005",
       slug: "creative-flow-dashboard",
 
-      title: "Creator Dashboard UI/UX Design — Figma & React | Bravix Creative",
+      title: "Creator Dashboard UI/UX Design — Figma & React",
       shortDescription:
         "Modern, responsive dashboard UI concept for content creators. Manages analytics, income, tasks, and content in a visually balanced, low-friction interface. Built in Figma & React.",
 
-      seoTitle: "Creative Flow Dashboard UI",
+      seoTitle: "Creative Flow Dashboard UI | Bravix Creative",
       seoDescription:
         "Modern, responsive, aesthetic UI/UX dashboard for creators. Optimized for task, earnings, content, and analytics management.",
       keywords: [
@@ -496,12 +493,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1006",
       slug: "fast-food-restaurant-website",
 
-      title:
-        "Restaurant Website with Online Ordering & Real-Time Tracking | Bravix Creative",
+      title: "Restaurant Website with Online Ordering & Real-Time Tracking",
       shortDescription:
         "Full-featured React restaurant website with cart, secure payment, real-time order tracking, and staff admin panel. Mobile-first design built for Quick Bite.",
 
-      seoTitle: "Fast Food Restaurant Website",
+      seoTitle: "Fast Food Restaurant Website | Bravix Creative",
       seoDescription:
         "Modern and interactive fast food website for Quick Bite. Optimized online ordering, payment, and real-time tracking.",
       keywords: [
@@ -586,12 +582,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1007",
       slug: "ta-travel-web-site",
 
-      title:
-        "Tourism Website with Admin Panel & Newsletter Integration | Bravix Creative",
+      title: "Tourism Website with Admin Panel & Newsletter Integration",
       shortDescription:
         "Modern React tourism platform with destination pages, customer reviews, newsletter management, and Google Analytics tracking. Built for TA-Travel with Node.js & MongoDB.",
 
-      seoTitle: "TA-Travel Website | Modern Tourism Platform & Admin Panel",
+      seoTitle:
+        "TA-Travel Website | Modern Tourism Platform & Admin  | Bravix Creative",
       seoDescription:
         "A modern website developed for TA-Travel with destination highlights, customer reviews, newsletter functionality, and admin panel optimization.",
       keywords: [
@@ -679,18 +675,232 @@ export const portfolioData: Record<string, Project[]> = {
         },
       ],
     },
+    {
+      id: "1008",
+      slug: "flora-adinda-landscape-design-website",
+
+      title: "Landscape Architecture Website with Multi-Language SEO",
+
+      shortDescription:
+        "Luxury landscape architecture website developed for Flora Adında. Built with Next.js, multilingual SEO architecture, dynamic project portfolio management, localized routing, and premium visual storytelling.",
+
+      seoTitle:
+        "Flora Adında Landscape Architecture Website Case Study | Bravix Creative",
+
+      seoDescription:
+        "Premium landscape architecture website developed with Next.js, multilingual SEO infrastructure, dynamic project management, and high-end visual presentation. Case study by Bravix Creative.",
+
+      keywords: [
+        "landscape architecture website",
+        "landscape design website",
+        "nextjs corporate website",
+        "multilingual website development",
+        "seo optimized website",
+        "premium web design",
+        "corporate website case study",
+        "bravix creative",
+      ],
+
+      client: "Flora Adında",
+
+      type: "web-design",
+
+      liveUrl: "https://floragroup.vercel.app/en",
+
+      category: "Corporate Website",
+
+      industry: "Landscape Architecture",
+
+      serviceType: "Landscape Architecture Website Development",
+
+      description:
+        "Flora Adında is a premium landscape architecture studio specializing in private gardens, hotel landscapes, rooftop terraces, and commercial outdoor environments. The goal of this project was to create a digital experience that reflects the elegance and sophistication of the studio's design philosophy while presenting projects in a visually immersive and SEO-friendly format. The website was developed with a strong focus on multilingual accessibility, organic search visibility, and premium user experience across all devices.",
+
+      challenge:
+        "The client required a modern corporate website capable of showcasing high-end landscape architecture projects while serving visitors in multiple languages. Existing portfolio solutions lacked scalability, international SEO support, and a structured content architecture. Additionally, project pages needed to perform well in search engines while maintaining a luxury visual presentation that reflects the quality of the studio's work.",
+
+      solution:
+        "We designed and developed a fully custom website using Next.js and TypeScript. The platform includes a multilingual routing system, localized URLs, project-specific SEO metadata, dynamic project detail pages, responsive image galleries, and a scalable content structure. Each project page was optimized for search engines with dedicated metadata, structured content sections, and localized slugs for Turkish, English, and Russian audiences. The result is a fast, visually refined website capable of supporting both brand positioning and long-term organic growth.",
+
+      process:
+        "The project began with extensive content planning and information architecture. We first defined the user journey, page hierarchy, and multilingual content structure. After establishing the visual direction, we designed premium layouts inspired by luxury landscape brands and editorial-style presentation. Development focused on performance, accessibility, SEO, and localization. Dynamic project templates, image galleries, category filtering, metadata management, and responsive layouts were implemented. Finally, all pages were optimized for Core Web Vitals, multilingual indexing, and scalable content expansion.",
+
+      results: [
+        "Fully localized website architecture in Turkish, English, and Russian",
+        "SEO-optimized project portfolio structure with localized URLs",
+        "Scalable content management architecture for future growth",
+        "Premium visual presentation aligned with luxury landscape brands",
+        "Improved discoverability for landscape architecture services",
+        "Responsive experience optimized for desktop, tablet, and mobile devices",
+        "Fast-loading Next.js application with strong Lighthouse performance",
+      ],
+
+      testimonial: {
+        content:
+          "The final website perfectly reflects our design philosophy. The multilingual structure and premium presentation allow us to showcase our projects professionally to both local and international clients.",
+        author: "Project Owner",
+        company: "Flora Adında",
+      },
+
+      adminPanel: {
+        title: "Content Architecture",
+        content:
+          "A scalable project architecture was developed to support future portfolio growth. Each project includes localized content, SEO metadata, galleries, project details, and structured information designed for both users and search engines.",
+      },
+
+      faq: [
+        {
+          question:
+            "What was the primary objective of the Flora Adında website project?",
+          answer:
+            "The goal was to create a premium digital presence capable of presenting landscape architecture projects professionally while supporting multilingual SEO and long-term content scalability.",
+        },
+        {
+          question: "Does the website support international visitors?",
+          answer:
+            "Yes. The platform was built with full localization support for Turkish, English, and Russian users, including translated URLs and SEO metadata.",
+        },
+        {
+          question: "How is SEO handled across the website?",
+          answer:
+            "Every page and project entry includes dedicated metadata, localized slugs, optimized image structures, semantic content hierarchy, and search-engine-friendly architecture.",
+        },
+        {
+          question: "What technologies were used during development?",
+          answer:
+            "The project was developed using Next.js, TypeScript, Tailwind CSS, next-intl, and deployed on Vercel with a focus on performance and scalability.",
+        },
+      ],
+
+      images: [
+        "/images/projects/flora-home.webp",
+        "/images/projects/flora-projects.webp",
+        "/images/projects/flora-contact.webp",
+      ],
+
+      coverImage: "/images/projects/flora-home.webp",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+        "SEO Architecture",
+        "Responsive Design",
+        "Dynamic Routing",
+        "Localized Routing",
+      ],
+
+      publishedAt: "2026-06-01",
+
+      updatedAt: "2026-06-05",
+    },
+    {
+      id: "1009",
+      slug: "mira-bistro-digital-restaurant-system",
+
+      title: "Mira Bistro Digital Restaurant System",
+      shortDescription:
+        "Premium multilingual restaurant website with QR menu, reservation system, custom admin panel and Supabase-powered content management.",
+
+      seoTitle: "Mira Bistro Digital Restaurant System | Bravix Creative",
+      seoDescription:
+        "A premium restaurant digital experience built with Next.js, Supabase, multilingual QR menu, reservation system, admin panel and responsive public website.",
+      keywords: [
+        "restaurant website",
+        "qr menu system",
+        "restaurant admin panel",
+        "reservation system",
+        "multilingual restaurant website",
+        "bravix creative",
+      ],
+
+      client: "Mira Bistro",
+      type: "web-design",
+      category: "Restaurant Digital System",
+      industry: "Food & Beverage",
+      serviceType: "Restaurant Digital Solutions",
+
+      description:
+        "Mira Bistro is a premium restaurant digital experience system designed for modern food and beverage businesses. The project combines a public restaurant website, multilingual QR menu, reservation system, table-based QR infrastructure and a custom admin panel.",
+      challenge:
+        "The goal was to create more than a basic restaurant website. The system needed to support multilingual visitors, allow the business owner to manage menu content, generate QR codes for tables and collect reservation requests without depending on external tools.",
+      solution:
+        "A complete digital restaurant system was designed and developed with Next.js and Supabase. The public website includes About, Gallery, Contact, Menu and Reservation pages. The admin panel allows product, category, table and reservation management. QR codes can be generated and downloaded as branded PNG files for each table.",
+      process:
+        "The project started with a premium restaurant brand direction and mobile-first QR menu experience. After defining the public site structure, Supabase was integrated for products, categories, tables, reservations and image storage. The admin panel was then built to manage operational content, followed by responsive polish, SEO metadata, loading states and production deployment preparation.",
+      results: [
+        "Fully responsive premium restaurant website",
+        "Multilingual QR menu experience in TR, EN and RU",
+        "Custom admin panel for products, categories, tables and reservations",
+        "Branded QR PNG download system for restaurant tables",
+        "Reservation requests collected directly through the website",
+      ],
+
+      testimonial: {
+        content:
+          "The project turned a simple restaurant website idea into a complete digital experience system with QR menu, reservations and a professional admin panel.",
+        author: "Bravix Creative Team",
+        company: "Mira Bistro Demo",
+      },
+
+      adminPanel: {
+        title: "Custom Admin Panel",
+        content:
+          "The admin panel enables restaurant owners to manage products, categories, table QR codes and reservation requests from a single interface. The system is mobile responsive and designed for practical daily use.",
+      },
+
+      faq: [
+        {
+          question: "Does the QR menu include ordering functionality?",
+          answer:
+            "No. The default QR menu focuses on menu viewing and table-based access. Online ordering can be added later as a separate module if needed.",
+        },
+        {
+          question: "Can the restaurant update its own menu?",
+          answer:
+            "Yes. Products, categories, prices, images and table QR data can be managed through the custom admin panel.",
+        },
+        {
+          question: "Is the system multilingual?",
+          answer:
+            "Yes. The public website and QR menu support Turkish, English and Russian content.",
+        },
+      ],
+
+      images: [
+        "/images/projects/mira-bistro.webp",
+        "/images/projects/mira-bistro-admin.webp",
+        "/images/projects/mira-bistro-qr.webp",
+      ],
+      coverImage: "/images/projects/mira-bistro.webp",
+      liveUrl: "https://mira-bistro.vercel.app/en",
+      viewLiveSite: "View Demo",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+      ],
+
+      publishedAt: "2026-05-25",
+      updatedAt: "2026-05-25",
+    },
   ],
   tr: [
     {
       id: "1001",
       slug: "apart-otel-web-sitesi-ve-yonetici-paneli",
 
-      title:
-        "Rezervasyon Odaklı Otel Web Sitesi ve Yönetim Paneli | Bravix Creative",
+      title: "Rezervasyon Odaklı Otel Web Sitesi ve Yönetim Paneli",
       shortDescription:
         "Google Calendar entegrasyonu, fiyat ve müsaitlik yönetimi ile özel yönetim paneli içeren React tabanlı modern otel web sitesi. Monihomes için geliştirildi.",
 
-      seoTitle: "Apart Otel Web Sitesi ve Yönetim Paneli",
+      seoTitle: "Apart Otel Web Sitesi ve Yönetim Paneli | Bravix Creative",
       seoDescription:
         "Monihomes için geliştirilen modern otel web sitesi ve yönetim paneli. React, Node.js ve Google Calendar entegrasyonu ile profesyonel çözüm.",
       keywords: [
@@ -776,12 +986,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1002",
       slug: "bag-yatirim-web-sitesi",
 
-      title:
-        "Bağ Yatırım Şirketi İçin İki Dilli Kurumsal Web Sitesi | Bravix Creative",
+      title: "Bağ Yatırım Şirketi İçin İki Dilli Kurumsal Web Sitesi",
       shortDescription:
         "React ve i18next ile geliştirilmiş hızlı, iki dilli yatırım web sitesi. Yerel ve yabancı yatırımcılara hitap eden güven odaklı tasarım ve net içerik yapısı.",
 
-      seoTitle: "Bağ Yatırım Web Sitesi",
+      seoTitle:
+        "Bağ Yatırım Şirketi İçin İki Dilli Kurumsal Web Sitesi | Bravix Creative",
       seoDescription:
         "Konya’daki bir bağ yatırım şirketi için modern, hızlı ve iki dilli web sitesi. React ve i18next ile optimize edilmiş çözüm.",
       keywords: [
@@ -855,12 +1065,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1003",
       slug: "the-glass-hut-kabin-tanitim-sitesi",
 
-      title:
-        "Glamping Kabin Web Sitesi — Rezervasyon & Tanıtım | Bravix Creative",
+      title: "Glamping Kabin Web Sitesi — Rezervasyon & Tanıtım",
       shortDescription:
         "Cam kabin deneyimini sunan tek sayfalık React web sitesi. Rezervasyon formu, sık sorulan sorular, tam ekran görseller ve Framer Motion animasyonları ile doğa atmosferi.",
 
-      seoTitle: "The Glass Hut – Glamping Kabin Web Sitesi",
+      seoTitle:
+        "Glamping Kabin Web Sitesi — Rezervasyon & Tanıtım | Bravix Creative",
       seoDescription:
         "Doğayla iç içe glamping deneyimi sunan cam kabin için tek sayfalık tanıtım web sitesi. Kolay rezervasyon ve bilgi erişimi.",
       keywords: [
@@ -940,12 +1150,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1004",
       slug: "mindfulness-uygulama-tanitim-sitesi",
 
-      title:
-        "Mindfulness Uygulaması için Nefes Animasyonlu Açılış Sayfası | Bravix Creative",
+      title: "Mindfulness Uygulaması için Nefes Animasyonlu Açılış Sayfası",
       shortDescription:
         "ZenMind için sakin ve dönüşüm odaklı React açılış sayfası. İnteraktif nefes animasyonu, fiyatlandırma, kullanıcı yorumları ve mobil uyumlu tasarım.",
 
-      seoTitle: "Mindfulness Uygulaması Açılış Sayfası",
+      seoTitle: "Mindfulness Uygulaması Açılış Sayfası  | Bravix Creative",
       seoDescription:
         "Sakin tasarım, etkileşimli nefes animasyonu ve mobil uyumlu deneyim sunan tek sayfalık ZenMind açılış sayfası.",
       keywords: [
@@ -1025,12 +1234,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1005",
       slug: "yaratici-akis-paneli-arayuzu",
 
-      title:
-        "İçerik Üreticileri için Dashboard UI/UX Tasarımı | Figma & React | Bravix Creative",
+      title: "İçerik Üreticileri için Dashboard UI/UX Tasarımı | Figma & React",
       shortDescription:
         "Analiz, gelir, görev ve içerik yönetimi için modern ve duyarlı dashboard arayüzü. Figma ve React ile geliştirilmiş, düşük bilişsel yük odaklı tasarım.",
 
-      seoTitle: "Creative Flow Dashboard UI",
+      seoTitle:
+        "İçerik Üreticileri için Dashboard UI/UX Tasarımı | Figma & React | Bravix Creative",
       seoDescription:
         "Üreticiler için modern, duyarlı ve estetik dashboard UI/UX. Görev, gelir, içerik ve analiz yönetimi için optimize edildi.",
       keywords: [
@@ -1110,12 +1319,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1006",
       slug: "fast-food-restoran-web-sitesi",
 
-      title:
-        "Online Sipariş & Gerçek Zamanlı Takipli Restoran Web Sitesi | Bravix Creative",
+      title: "Online Sipariş & Gerçek Zamanlı Takipli Restoran Web Sitesi",
       shortDescription:
         "Sepet, güvenli ödeme, gerçek zamanlı sipariş takibi ve yönetim paneli içeren React tabanlı fast food web sitesi. Mobil öncelikli tasarım.",
 
-      seoTitle: "Fast Food Restoran Web Sitesi",
+      seoTitle:
+        "Online Sipariş & Gerçek Zamanlı Takipli Restoran Web Sitesi | Bravix Creative",
       seoDescription:
         "Quick Bite için modern ve etkileşimli fast food web sitesi. Online sipariş, ödeme ve gerçek zamanlı takip için optimize edildi.",
       keywords: [
@@ -1201,13 +1410,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1007",
       slug: "ta-travel-web-sitesi",
 
-      title:
-        "Yönetim Paneli & Bülten Entegrasyonlu Turizm Web Sitesi | Bravix Creative",
+      title: "Yönetim Paneli & Bülten Entegrasyonlu Turizm Web Sitesi",
       shortDescription:
         "Destinasyon sayfaları, müşteri yorumları, bülten yönetimi ve Google Analytics takibi sunan modern React turizm platformu. Node.js & MongoDB ile geliştirildi..",
 
       seoTitle:
-        "TA-Travel Web Sitesi | Modern Turizm Platformu ve Yönetim Paneli",
+        "Yönetim Paneli & Bülten Entegrasyonlu Turizm Web Sitesi | Bravix Creative",
       seoDescription:
         "TA-Travel için geliştirilen; destinasyon öne çıkanları, müşteri yorumları, bülten işlevi ve yönetim paneli optimizasyonu sunan modern web sitesi.",
       keywords: [
@@ -1291,18 +1499,232 @@ export const portfolioData: Record<string, Project[]> = {
         },
       ],
     },
+    {
+      id: "1008",
+      slug: "flora-adinda-peyzaj-web-sitesi",
+
+      title: "Çok Dilli SEO Altyapısına Sahip Peyzaj Mimarlığı Web Sitesi",
+
+      shortDescription:
+        "Flora Adında için geliştirilen premium peyzaj mimarlığı web sitesi. Next.js ile geliştirilen proje; çok dilli SEO altyapısı, dinamik proje portföy yönetimi, lokalize URL yapısı ve güçlü görsel hikâye anlatımı sunmaktadır.",
+
+      seoTitle:
+        "Flora Adında Peyzaj Mimarlığı Web Sitesi Vaka Çalışması | Bravix Creative",
+
+      seoDescription:
+        "Next.js ile geliştirilen premium peyzaj mimarlığı web sitesi. Çok dilli SEO altyapısı, dinamik proje yönetimi ve üst düzey görsel deneyim sunan kurumsal web sitesi vaka çalışması.",
+
+      keywords: [
+        "peyzaj mimarlığı web sitesi",
+        "peyzaj tasarım web sitesi",
+        "nextjs kurumsal web sitesi",
+        "çok dilli web sitesi geliştirme",
+        "seo uyumlu web sitesi",
+        "premium web tasarım",
+        "kurumsal web sitesi vaka çalışması",
+        "bravix creative",
+      ],
+
+      client: "Flora Adında",
+
+      type: "web-design",
+
+      liveUrl: "https://floragroup.vercel.app/tr",
+
+      category: "Kurumsal Web Sitesi",
+
+      industry: "Peyzaj Mimarlığı",
+
+      serviceType: "Peyzaj Mimarlığı Web Sitesi Geliştirme",
+
+      description:
+        "Flora Adında; özel bahçeler, otel peyzajları, çatı terasları ve ticari açık alan projelerinde uzmanlaşmış premium bir peyzaj mimarlığı stüdyosudur. Bu projenin amacı, markanın tasarım anlayışındaki zarafet ve estetik yaklaşımı dijital ortama taşırken projelerini etkileyici, SEO uyumlu ve görsel açıdan güçlü bir şekilde sunmaktı. Web sitesi; çok dilli erişilebilirlik, organik görünürlük ve tüm cihazlarda kusursuz kullanıcı deneyimi odağında geliştirildi.",
+
+      challenge:
+        "Müşteri, yüksek kaliteli peyzaj projelerini etkileyici biçimde sergileyebilecek ve farklı dillerde hizmet verebilecek modern bir kurumsal web sitesine ihtiyaç duyuyordu. Mevcut portföy çözümleri uluslararası SEO desteği, ölçeklenebilir içerik yönetimi ve düzenli bilgi mimarisi açısından yetersiz kalıyordu. Ayrıca proje sayfalarının arama motorlarında güçlü performans göstermesi gerekirken markanın premium kimliğini de koruması gerekiyordu.",
+
+      solution:
+        "Projeyi Next.js ve TypeScript kullanarak tamamen özel olarak tasarlayıp geliştirdik. Platform; çok dilli yönlendirme sistemi, lokalize URL yapıları, proje bazlı SEO metaverileri, dinamik proje detay sayfaları, responsive galeri yapıları ve ölçeklenebilir içerik mimarisi içeriyor. Her proje sayfası Türkçe, İngilizce ve Rusça kullanıcılar için optimize edilmiş SEO yapıları, lokalize slug'lar ve yapılandırılmış içerik bölümleriyle desteklendi. Sonuç olarak marka konumlandırmasını güçlendiren ve uzun vadeli organik büyümeyi destekleyen hızlı ve premium bir dijital deneyim ortaya çıktı.",
+
+      process:
+        "Proje; içerik planlaması ve bilgi mimarisi çalışmalarıyla başladı. İlk aşamada kullanıcı yolculuğu, sayfa hiyerarşisi ve çok dilli içerik yapısı oluşturuldu. Ardından lüks peyzaj markalarından ilham alınarak premium tasarım dili ve editoryal sunum yaklaşımı geliştirildi. Yazılım geliştirme sürecinde performans, erişilebilirlik, SEO ve lokalizasyon önceliklendirildi. Dinamik proje şablonları, galeri sistemleri, kategori filtreleme, metadata yönetimi ve responsive tasarım bileşenleri hayata geçirildi. Son aşamada ise tüm sayfalar Core Web Vitals, çok dilli indeksleme ve gelecekteki içerik genişlemelerine uygun olacak şekilde optimize edildi.",
+
+      results: [
+        "Türkçe, İngilizce ve Rusça dillerini destekleyen tam lokalize web sitesi altyapısı",
+        "Lokalize URL yapılarıyla SEO odaklı proje portföy sistemi",
+        "Gelecekteki içerik büyümesini destekleyen ölçeklenebilir mimari",
+        "Lüks peyzaj markalarıyla uyumlu premium görsel sunum",
+        "Peyzaj mimarlığı hizmetleri için artırılmış organik görünürlük",
+        "Masaüstü, tablet ve mobil cihazlarda optimize edilmiş kullanıcı deneyimi",
+        "Yüksek Lighthouse skorlarına sahip hızlı çalışan Next.js altyapısı",
+      ],
+
+      testimonial: {
+        content:
+          "Ortaya çıkan web sitesi tasarım anlayışımızı mükemmel şekilde yansıtıyor. Çok dilli yapı ve premium sunum sayesinde projelerimizi hem yerel hem de uluslararası müşterilere profesyonel biçimde sunabiliyoruz.",
+        author: "Proje Sahibi",
+        company: "Flora Adında",
+      },
+
+      adminPanel: {
+        title: "İçerik Mimarisi",
+        content:
+          "Portföyün gelecekte büyümesini desteklemek amacıyla ölçeklenebilir bir proje mimarisi oluşturuldu. Her proje; lokalize içerikler, SEO metaverileri, görsel galeriler, proje detayları ve hem kullanıcılar hem de arama motorları için optimize edilmiş yapılandırılmış bilgiler içermektedir.",
+      },
+
+      faq: [
+        {
+          question: "Flora Adında web sitesi projesinin temel amacı neydi?",
+          answer:
+            "Amaç, peyzaj mimarlığı projelerini profesyonel şekilde sunabilecek, çok dilli SEO desteğine sahip ve uzun vadede ölçeklenebilecek premium bir dijital platform oluşturmaktı.",
+        },
+        {
+          question: "Web sitesi uluslararası ziyaretçileri destekliyor mu?",
+          answer:
+            "Evet. Platform Türkçe, İngilizce ve Rusça dilleri için tam lokalizasyon desteği sunmaktadır. Buna çevrilmiş URL yapıları ve SEO metaverileri de dahildir.",
+        },
+        {
+          question: "Web sitesinde SEO nasıl uygulanmıştır?",
+          answer:
+            "Tüm sayfalar ve proje içerikleri özel metadata yapıları, lokalize slug'lar, optimize edilmiş görseller, semantik içerik hiyerarşisi ve arama motoru dostu teknik altyapı ile geliştirilmiştir.",
+        },
+        {
+          question: "Geliştirme sürecinde hangi teknolojiler kullanıldı?",
+          answer:
+            "Proje; Next.js, TypeScript, Tailwind CSS, next-intl ve Vercel kullanılarak performans, ölçeklenebilirlik ve SEO odaklı şekilde geliştirilmiştir.",
+        },
+      ],
+
+      images: [
+        "/images/projects/flora-home.webp",
+        "/images/projects/flora-projects.webp",
+        "/images/projects/flora-contact.webp",
+      ],
+
+      coverImage: "/images/projects/flora-home.webp",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+        "SEO Mimarisi",
+        "Responsive Tasarım",
+        "Dinamik Routing",
+        "Lokalize Routing",
+      ],
+
+      publishedAt: "2026-06-01",
+
+      updatedAt: "2026-06-05",
+    },
+    {
+      id: "1009",
+      slug: "mira-bistro-dijital-restoran-sistemi",
+
+      title: "Mira Bistro Dijital Restoran Sistemi",
+      shortDescription:
+        "Premium çok dilli restoran web sitesi, QR menü sistemi, rezervasyon altyapısı ve özel yönetim paneli.",
+
+      seoTitle: "Mira Bistro Dijital Restoran Sistemi | Bravix Creative",
+      seoDescription:
+        "Next.js ve Supabase ile geliştirilen premium restoran dijital deneyimi. QR menü, rezervasyon sistemi, yönetim paneli ve çok dilli yapı.",
+      keywords: [
+        "restoran web sitesi",
+        "qr menü sistemi",
+        "restoran yönetim paneli",
+        "rezervasyon sistemi",
+        "çok dilli restoran sitesi",
+        "bravix creative",
+      ],
+
+      client: "Mira Bistro",
+      type: "web-design",
+      category: "Restoran Dijital Sistemi",
+      industry: "Yeme İçme",
+      serviceType: "Restoran Dijital Çözümleri",
+
+      description:
+        "Mira Bistro, modern restoran markaları için geliştirilen premium bir dijital restoran deneyim sistemidir. Proje; public restoran web sitesi, çok dilli QR menü, rezervasyon sistemi, masa bazlı QR altyapısı ve özel yönetim panelini bir araya getirir.",
+      challenge:
+        "Amaç sadece bir restoran web sitesi oluşturmak değildi. Sistem; çok dilli kullanıcı deneyimini desteklemeli, işletme sahibinin menüyü yönetebilmesini sağlamalı, masalara özel QR kod üretmeli ve rezervasyon taleplerini merkezi şekilde toplamalıydı.",
+      solution:
+        "Next.js ve Supabase kullanılarak uçtan uca dijital restoran sistemi geliştirildi. Public tarafta Hakkımızda, Galeri, Menü, İletişim ve Rezervasyon sayfaları oluşturuldu. Yönetim paneli ile ürün, kategori, masa ve rezervasyon yönetimi sağlandı. Her masa için markalı QR PNG çıktıları üretilebilmektedir.",
+      process:
+        "Proje premium restoran marka dili ve mobile-first QR menü deneyimiyle başladı. Public yapı planlandıktan sonra Supabase entegrasyonu ile ürünler, kategoriler, masalar, rezervasyonlar ve görsel yönetimi geliştirildi. Sonrasında admin panel, responsive optimizasyonlar, SEO yapısı ve production hazırlıkları tamamlandı.",
+      results: [
+        "Tam responsive premium restoran web sitesi",
+        "TR, EN ve RU destekli çok dilli QR menü deneyimi",
+        "Ürün, kategori, masa ve rezervasyon yönetimi sağlayan özel admin paneli",
+        "Masalara özel markalı QR PNG indirme sistemi",
+        "Rezervasyon taleplerinin web sitesi üzerinden toplanması",
+      ],
+
+      testimonial: {
+        content:
+          "Proje, klasik restoran web sitesi fikrini QR menü, rezervasyon sistemi ve profesyonel yönetim paneliyle tam kapsamlı dijital deneyime dönüştürdü.",
+        author: "Bravix Creative Ekibi",
+        company: "Mira Bistro Demo",
+      },
+
+      adminPanel: {
+        title: "Özel Yönetim Paneli",
+        content:
+          "Yönetim paneli sayesinde restoran sahibi ürünleri, kategorileri, masa QR kodlarını ve rezervasyon taleplerini tek panel üzerinden yönetebilir. Sistem mobil uyumlu ve günlük operasyon kullanımına uygundur.",
+      },
+
+      faq: [
+        {
+          question: "QR menü sistemi sipariş alıyor mu?",
+          answer:
+            "Hayır. Varsayılan yapı yalnızca menü görüntüleme ve masa bazlı erişim deneyimine odaklanır. Online sipariş sistemi ihtiyaç halinde ayrıca geliştirilebilir.",
+        },
+        {
+          question: "Restoran kendi menüsünü güncelleyebilir mi?",
+          answer:
+            "Evet. Ürünler, kategoriler, fiyatlar, görseller ve masa QR verileri yönetim paneli üzerinden güncellenebilir.",
+        },
+        {
+          question: "Sistem çok dilli mi?",
+          answer:
+            "Evet. Public web sitesi ve QR menü sistemi Türkçe, İngilizce ve Rusça dillerini desteklemektedir.",
+        },
+      ],
+
+      images: [
+        "/images/projects/mira-bistro.webp",
+        "/images/projects/mira-bistro-admin.webp",
+        "/images/projects/mira-bistro-qr.webp",
+      ],
+      coverImage: "/images/projects/mira-bistro.webp",
+      liveUrl: "https://mira-bistro.vercel.app/tr",
+      viewLiveSite: "Siteyi Gör",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+      ],
+
+      publishedAt: "2026-05-25",
+      updatedAt: "2026-05-25",
+    },
   ],
   ru: [
     {
       id: "1001",
       slug: "veb-sayt-apart-otelya-i-administrativnaya-panel",
 
-      title:
-        "Сайт отеля с системой бронирования и админ-панелью | Bravix Creative",
+      title: "Сайт отеля с системой бронирования и админ-панелью",
       shortDescription:
         "Современный сайт апарт-отеля на React с синхронизацией Google Calendar, управлением ценами и доступностью. Заявки — мгновенно на email и WhatsApp.",
 
-      seoTitle: "Сайт апарт-отеля и админ-панель",
+      seoTitle:
+        "Сайт отеля с системой бронирования и админ-панелью | Bravix Creative",
       seoDescription:
         "Современный сайт отеля и админ-панель, разработанные для Monihomes. Профессиональное решение на React, Node.js и с интеграцией Google Calendar.",
       keywords: [
@@ -1388,12 +1810,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1002",
       slug: "veb-sayt-investiciy-v-vinodelni",
 
-      title:
-        "Двуязычный корпоративный сайт для инвестиционной компании | Bravix Creative",
+      title: "Двуязычный корпоративный сайт для инвестиционной компании",
       shortDescription:
         "Быстрый двуязычный сайт на React и i18next для компании по инвестициям в виноградники. Доверительный дизайн для местных и иностранных инвесторов.",
 
-      seoTitle: "Сайт для инвестиций в виноградники",
+      seoTitle:
+        "Двуязычный корпоративный сайт для инвестиционной компании | Bravix Creative",
       seoDescription:
         "Современный, быстрый и двуязычный сайт для компании по инвестициям в виноградники в Конье. Оптимизированное решение на React и i18next.",
       keywords: [
@@ -1467,11 +1889,11 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1003",
       slug: "the-glass-hut-sayt-dlya-steklyannogo-domika",
 
-      title: "Сайт глэмпинг-домика с бронированием и FAQ | Bravix Creative",
+      title: "Сайт глэмпинг-домика с бронированием и FAQ",
       shortDescription:
         "Одностраничный React-сайт для стеклянного домика в природе. Форма бронирования, FAQ, полноэкранные визуалы и плавные анимации на Framer Motion.",
 
-      seoTitle: "The Glass Hut – сайт глэмпинг-домика",
+      seoTitle: "Сайт глэмпинг-домика с бронированием и FAQ | Bravix Creative",
       seoDescription:
         "Одностраничный промо-сайт для стеклянного домика с погружением в природу. Удобный доступ к бронированию и информации.",
       keywords: [
@@ -1551,12 +1973,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1004",
       slug: "mindfulness-app-landing-page",
 
-      title:
-        "Лендинг mindfulness-приложения с анимацией дыхания | Bravix Creative",
+      title: "Лендинг mindfulness-приложения с анимацией дыхания",
       shortDescription:
         "Спокойный конверсионный лендинг ZenMind на React. Интерактивная анимация дыхания, тарифы, отзывы пользователей и мобильная адаптация с Lottie & Framer Motion.",
 
-      seoTitle: "Лендинг для mindfulness-приложения",
+      seoTitle:
+        "Лендинг mindfulness-приложения с анимацией дыхания | Bravix Creative",
       seoDescription:
         "Одностраничный лендинг ZenMind со спокойным дизайном, интерактивной анимацией дыхания и мобильной адаптацией.",
       keywords: [
@@ -1636,12 +2058,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1005",
       slug: "panel-upravleniya-creator-flow",
 
-      title:
-        "UI/UX дашборд для авторов контента — Figma & React | Bravix Creative",
+      title: "UI/UX дашборд для авторов контента — Figma & React",
       shortDescription:
         "Современный адаптивный дашборд для управления аналитикой, доходом, задачами и контентом. Спроектирован в Figma, реализован на React с минимальной когнитивной нагрузкой.",
 
-      seoTitle: "Creative Flow Dashboard UI",
+      seoTitle:
+        "UI/UX дашборд для авторов контента — Figma & React | Bravix Creative",
       seoDescription:
         "Современный, адаптивный и эстетичный UI/UX-дашборд для авторов. Оптимизирован для управления задачами, доходом, контентом и аналитикой.",
       keywords: [
@@ -1722,11 +2144,12 @@ export const portfolioData: Record<string, Project[]> = {
       slug: "sayt-fastfud-restorana",
 
       title:
-        "Сайт ресторана с онлайн-заказом и отслеживанием в реальном времени | Bravix Creative",
+        "Сайт ресторана с онлайн-заказом и отслеживанием в реальном времени",
       shortDescription:
         "React-платформа для быстрого питания: корзина, безопасная оплата, трекинг заказов и админ-панель для персонала. Mobile-first дизайн для Quick Bite.",
 
-      seoTitle: "Сайт ресторана быстрого питания",
+      seoTitle:
+        "Сайт ресторана с онлайн-заказом и отслеживанием в реальном времени | Bravix Creative",
       seoDescription:
         "Современный и интерактивный сайт быстрого питания для Quick Bite. Оптимизирован для онлайн-заказов, оплаты и отслеживания в реальном времени.",
       keywords: [
@@ -1812,13 +2235,12 @@ export const portfolioData: Record<string, Project[]> = {
       id: "1007",
       slug: "ta-travel-vebsayt",
 
-      title:
-        "Туристический сайт с админ-панелью и интеграцией рассылки | Bravix Creative",
+      title: "Туристический сайт с админ-панелью и интеграцией рассылки",
       shortDescription:
         "Современная React-платформа для TA-Travel: направления, отзывы, управление рассылкой и Google Analytics. Реализовано на Node.js и MongoDB.",
 
       seoTitle:
-        "Сайт TA-Travel | Современная туристическая платформа и админ-панель",
+        "Туристический сайт с админ-панелью и интеграцией рассылки | Bravix Creative",
       seoDescription:
         "Современный сайт для TA-Travel с направлениями, отзывами клиентов, функцией рассылки и оптимизированной админ-панелью.",
       keywords: [
@@ -1901,6 +2323,219 @@ export const portfolioData: Record<string, Project[]> = {
             "Проект был реализован с использованием React, Tailwind CSS, Node.js, MongoDB, Firebase Hosting, i18next, Google Analytics и Email API.",
         },
       ],
+    },
+    {
+      id: "1008",
+      slug: "flora-adinda-landshaftnyy-veb-sayt",
+
+      title: "Сайт Ландшафтной Архитектуры с Мультиязычным SEO",
+
+      shortDescription:
+        "Премиальный сайт ландшафтной архитектуры, разработанный для Flora Adında. Проект создан на Next.js с мультиязычной SEO-архитектурой, динамическим управлением портфолио, локализованными URL и визуальной подачей премиум-класса.",
+
+      seoTitle:
+        "Кейс: Сайт Ландшафтной Архитектуры Flora Adında | Bravix Creative",
+
+      seoDescription:
+        "Премиальный сайт ландшафтной архитектуры, разработанный на Next.js с мультиязычной SEO-инфраструктурой, динамическим управлением проектами и высококлассной визуальной презентацией. Кейс от Bravix Creative.",
+
+      keywords: [
+        "сайт ландшафтной архитектуры",
+        "сайт ландшафтного дизайна",
+        "корпоративный сайт nextjs",
+        "разработка мультиязычных сайтов",
+        "seo оптимизированный сайт",
+        "премиальный веб-дизайн",
+        "кейс корпоративного сайта",
+        "bravix creative",
+      ],
+
+      client: "Flora Adında",
+
+      type: "web-design",
+
+      liveUrl: "https://floragroup.vercel.app/ru",
+
+      category: "Корпоративный Сайт",
+
+      industry: "Ландшафтная Архитектура",
+
+      serviceType: "Разработка Сайта Ландшафтной Архитектуры",
+
+      description:
+        "Flora Adında — премиальная студия ландшафтной архитектуры, специализирующаяся на частных садах, гостиничных ландшафтах, террасах на крышах и коммерческих открытых пространствах. Цель проекта заключалась в создании цифровой платформы, отражающей элегантность и философию дизайна студии, а также позволяющей эффектно демонстрировать проекты в SEO-оптимизированном и визуально привлекательном формате. Сайт был разработан с акцентом на мультиязычность, органическую видимость в поисковых системах и безупречный пользовательский опыт на всех устройствах.",
+
+      challenge:
+        "Клиенту требовался современный корпоративный сайт, способный эффективно демонстрировать проекты высокого уровня и одновременно обслуживать международную аудиторию на нескольких языках. Существующие решения для портфолио не обеспечивали достаточной масштабируемости, поддержки международного SEO и структурированной архитектуры контента. Кроме того, страницы проектов должны были хорошо индексироваться поисковыми системами, сохраняя премиальный визуальный стиль бренда.",
+
+      solution:
+        "Мы разработали полностью индивидуальный веб-сайт на основе Next.js и TypeScript. Платформа включает мультиязычную систему маршрутизации, локализованные URL-адреса, SEO-метаданные для каждого проекта, динамические страницы проектов, адаптивные галереи изображений и масштабируемую структуру контента. Каждая страница проекта была оптимизирована для поисковых систем с помощью локализованных URL, структурированного контента и специализированных SEO-настроек для турецкой, английской и русскоязычной аудитории. В результате был создан быстрый и визуально изысканный сайт, способствующий укреплению бренда и долгосрочному органическому росту.",
+
+      process:
+        "Работа над проектом началась с детального планирования контента и разработки информационной архитектуры. На первом этапе были определены пользовательские сценарии, структура страниц и мультиязычная модель контента. Затем была разработана визуальная концепция, вдохновлённая премиальными брендами в сфере ландшафтной архитектуры и редакционным стилем подачи информации. В процессе разработки особое внимание уделялось производительности, доступности, SEO и локализации. Были реализованы динамические шаблоны проектов, галереи изображений, система фильтрации категорий, управление метаданными и адаптивные интерфейсы. Финальным этапом стала оптимизация всех страниц под Core Web Vitals, мультиязычную индексацию и дальнейшее масштабирование контента.",
+
+      results: [
+        "Полностью локализованная архитектура сайта на турецком, английском и русском языках",
+        "SEO-оптимизированная структура портфолио с локализованными URL",
+        "Масштабируемая архитектура контента для дальнейшего развития проекта",
+        "Премиальная визуальная подача, соответствующая брендам класса люкс",
+        "Повышенная видимость услуг ландшафтной архитектуры в поисковых системах",
+        "Адаптивный пользовательский опыт для компьютеров, планшетов и смартфонов",
+        "Высокопроизводительное приложение на Next.js с отличными показателями Lighthouse",
+      ],
+
+      testimonial: {
+        content:
+          "Итоговый сайт идеально отражает нашу философию дизайна. Благодаря мультиязычной структуре и премиальной подаче мы можем профессионально представлять свои проекты как местным, так и международным клиентам.",
+        author: "Владелец Проекта",
+        company: "Flora Adında",
+      },
+
+      adminPanel: {
+        title: "Архитектура Контента",
+        content:
+          "Для поддержки дальнейшего роста портфолио была разработана масштабируемая архитектура проектов. Каждый проект включает локализованный контент, SEO-метаданные, галереи изображений, подробную информацию о проекте и структурированные данные, оптимизированные как для пользователей, так и для поисковых систем.",
+      },
+
+      faq: [
+        {
+          question: "Какова была основная цель проекта сайта Flora Adında?",
+          answer:
+            "Главной целью было создание премиальной цифровой платформы для профессиональной презентации проектов ландшафтной архитектуры с поддержкой мультиязычного SEO и возможностью масштабирования контента в будущем.",
+        },
+        {
+          question: "Поддерживает ли сайт международных посетителей?",
+          answer:
+            "Да. Платформа полностью локализована для турецкой, английской и русской аудитории, включая переведённые URL-адреса и SEO-метаданные.",
+        },
+        {
+          question: "Как реализована SEO-оптимизация сайта?",
+          answer:
+            "Каждая страница и проект имеют индивидуальные SEO-метаданные, локализованные URL, оптимизированные изображения, семантическую структуру контента и архитектуру, дружественную к поисковым системам.",
+        },
+        {
+          question: "Какие технологии использовались при разработке?",
+          answer:
+            "Проект был разработан с использованием Next.js, TypeScript, Tailwind CSS, next-intl и Vercel с акцентом на производительность, масштабируемость и SEO.",
+        },
+      ],
+
+      images: [
+        "/images/projects/flora-home.webp",
+        "/images/projects/flora-projects.webp",
+        "/images/projects/flora-contact.webp",
+      ],
+
+      coverImage: "/images/projects/flora-home.webp",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+        "SEO Architecture",
+        "Responsive Design",
+        "Dynamic Routing",
+        "Localized Routing",
+      ],
+
+      publishedAt: "2026-06-01",
+
+      updatedAt: "2026-06-05",
+    },
+    {
+      id: "1009",
+      slug: "tsifrovaya-restorannaya-sistema-mira-bistro",
+      title: "Цифровая ресторанная система Mira Bistro",
+      shortDescription:
+        "Премиальный многоязычный сайт ресторана с QR-меню, системой бронирования и административной панелью.",
+
+      seoTitle: "Цифровая ресторанная система Mira Bistro | Bravix Creative",
+      seoDescription:
+        "Премиальный цифровой ресторанный опыт на базе Next.js и Supabase. QR-меню, система бронирования, административная панель и многоязычная структура.",
+      keywords: [
+        "сайт ресторана",
+        "qr меню",
+        "админ панель ресторана",
+        "система бронирования",
+        "многоязычный сайт ресторана",
+        "bravix creative",
+      ],
+
+      client: "Mira Bistro",
+      type: "web-design",
+      category: "Цифровая ресторанная система",
+      industry: "Еда и напитки",
+      serviceType: "Цифровые решения для ресторанов",
+
+      description:
+        "Mira Bistro — это премиальная цифровая ресторанная система, разработанная для современных food & beverage брендов. Проект объединяет публичный сайт ресторана, многоязычное QR-меню, систему бронирования, QR-инфраструктуру для столов и административную панель.",
+      challenge:
+        "Цель заключалась не просто в создании ресторанного сайта. Система должна была поддерживать многоязычный опыт, позволять владельцу управлять меню, создавать QR-коды для столов и централизованно собирать заявки на бронирование.",
+      solution:
+        "Была разработана полноценная цифровая ресторанная система с использованием Next.js и Supabase. Публичная часть включает страницы О нас, Галерея, Меню, Контакты и Бронирование. Административная панель позволяет управлять блюдами, категориями, столами и заявками на бронирование. Для каждого стола можно генерировать брендированные QR PNG.",
+      process:
+        "Проект начался с разработки премиального ресторанного визуального направления и mobile-first QR-меню. После планирования публичной структуры была интегрирована Supabase для управления блюдами, категориями, столами, бронированиями и изображениями. Затем были реализованы административная панель, responsive-оптимизация, SEO и подготовка к production.",
+      results: [
+        "Полностью адаптивный премиальный сайт ресторана",
+        "Многоязычное QR-меню с поддержкой TR, EN и RU",
+        "Административная панель для управления блюдами, категориями, столами и бронированиями",
+        "Система скачивания брендированных QR PNG для столов",
+        "Сбор заявок на бронирование напрямую через сайт",
+      ],
+
+      testimonial: {
+        content:
+          "Проект превратил обычную идею ресторанного сайта в полноценную цифровую систему с QR-меню, бронированием и профессиональной административной панелью.",
+        author: "Команда Bravix Creative",
+        company: "Mira Bistro Demo",
+      },
+
+      adminPanel: {
+        title: "Административная панель",
+        content:
+          "Административная панель позволяет владельцу ресторана управлять блюдами, категориями, QR-кодами столов и заявками на бронирование из одного интерфейса. Система адаптирована для мобильных устройств и ежедневного использования.",
+      },
+
+      faq: [
+        {
+          question: "Принимает ли QR-меню заказы?",
+          answer:
+            "Нет. Базовая система ориентирована только на просмотр меню и доступ по QR-коду для столов. Онлайн-заказы могут быть реализованы отдельно при необходимости.",
+        },
+        {
+          question: "Может ли ресторан самостоятельно обновлять меню?",
+          answer:
+            "Да. Блюда, категории, цены, изображения и QR-данные столов обновляются через административную панель.",
+        },
+        {
+          question: "Поддерживает ли система несколько языков?",
+          answer:
+            "Да. Публичный сайт и QR-меню поддерживают турецкий, английский и русский языки.",
+        },
+      ],
+
+      images: [
+        "/images/projects/mira-bistro.webp",
+        "/images/projects/mira-bistro-admin.webp",
+        "/images/projects/mira-bistro-qr.webp",
+      ],
+      coverImage: "/images/projects/mira-bistro.webp",
+      liveUrl: "https://mira-bistro.vercel.app",
+      viewLiveSite: "Открыть сайт",
+
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "next-intl",
+        "Vercel",
+      ],
+
+      publishedAt: "2026-05-25",
+      updatedAt: "2026-05-25",
     },
   ],
 };

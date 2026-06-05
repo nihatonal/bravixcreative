@@ -39,7 +39,7 @@ const staticPaths = {
     en: "blog",
     ru: "blog",
   },
-   projects: {
+  projects: {
     tr: "projeler",
     en: "projects",
     ru: "proekty",
@@ -74,6 +74,11 @@ const serviceRoutes = {
     en: { section: "services", slug: "website-maintenance" },
     tr: { section: "hizmetler", slug: "website-bakimi" },
     ru: { section: "uslugi", slug: "podderzhka-sayta" },
+  },
+  "restaurant-digital-solutions": {
+    en: { section: "services", slug: "restaurant-digital-solutions" },
+    tr: { section: "hizmetler", slug: "restoran-dijital-cozumleri" },
+    ru: { section: "uslugi", slug: "tsifrovye-resheniya-dlya-restoranov" },
   },
 };
 

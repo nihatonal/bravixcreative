@@ -67,7 +67,7 @@ const SideMenu: FC<SidebarProps> = ({ isOpen, onClose }) => {
     "
       >
         <div className="flex items-center justify-between gap-5">
-          <Logo />
+          <Logo className="text-white"/>
           <button
             onClick={onClose}
             aria-label="close modal"

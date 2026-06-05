@@ -366,8 +366,7 @@ export const trServices: ServicePagesBySlug = {
   },
   "ecommerce-development": {
     meta: {
-      title:
-        "React ile Özel E-Ticaret Sitesi Geliştirme | Bravix Creative",
+      title: "React ile Özel E-Ticaret Sitesi Geliştirme | Bravix Creative",
       description:
         "Hızlı ödeme, güvenli altyapı ve mobil öncelikli tasarımla ölçeklenebilir online mağazalar. React & Next.js ile yüksek dönüşüm. 799$'dan başlar.",
     },
@@ -551,8 +550,7 @@ export const trServices: ServicePagesBySlug = {
   },
   "seo-optimization": {
     meta: {
-      title:
-        "Teknik SEO & On-Page Optimizasyon Hizmetleri | Bravix Creative",
+      title: "Teknik SEO & On-Page Optimizasyon Hizmetleri | Bravix Creative",
       description:
         "Teknik SEO denetimleri, Core Web Vitals optimizasyonu ve içerik yapılandırmasıyla arama sıralamalarını yükseltin. Ölçülebilir, gerçek sonuçlar.",
     },
@@ -728,8 +726,7 @@ export const trServices: ServicePagesBySlug = {
   },
   "website-maintenance": {
     meta: {
-      title:
-        "Web Sitesi Bakım & Destek Planları | Bravix Creative",
+      title: "Web Sitesi Bakım & Destek Planları | Bravix Creative",
       description:
         "Sitenizi hızlı, güvenli ve güncel tutun. Performans takibi, güncellemeler, hata düzeltmeleri ve içerik değişikliklerini kapsayan aylık bakım planları.",
     },
@@ -901,6 +898,165 @@ export const trServices: ServicePagesBySlug = {
       description:
         "Pratik güncellemeler, hızlı destek, teknik bakım ve uzun vadeli kalite kontrol ile web sitenizi yönetmenize yardımcı olabiliriz.",
       button: "Website Bakımını Başlatın",
+    },
+  },
+  "restaurant-digital-solutions": {
+    meta: {
+      title: "Restoran Dijital Çözümleri | QR Menü, Rezervasyon ve Web Sitesi",
+      description:
+        "Restoranlar, kafeler ve premium işletmeler için QR menü, rezervasyon sistemi, yönetim paneli ve modern web sitesi çözümleri.",
+    },
+    hero: {
+      eyebrow: "Restoran Dijital Çözümleri",
+      title: "Restoranınız için premium dijital deneyim sistemi",
+      description:
+        "QR menü, rezervasyon sistemi, çok dilli web sitesi ve yönetim paneliyle restoran markanızı daha modern, hızlı ve profesyonel hale getiriyoruz.",
+      primaryCta: "Teklif Al",
+      secondaryCta: "Projeleri İncele",
+    },
+    trustStrip: [
+      "QR menü ve masa yönetimi",
+      "Çok dilli restoran web sitesi",
+      "Rezervasyon ve bildirim altyapısı",
+    ],
+    whatWeBuild: {
+      eyebrow: "Neler Sunuyoruz",
+      title: "Restoranınızın dijital ihtiyaçlarını tek sistemde topluyoruz",
+      description:
+        "Hazır şablon hissi vermeyen, markanıza özel tasarlanmış restoran web sitesi ve operasyon odaklı dijital altyapı geliştiriyoruz.",
+      items: [
+        {
+          title: "QR Menü Sistemi",
+          text: "Masa bazlı QR kodlar, kategori ve ürün yönetimiyle modern dijital menü deneyimi.",
+        },
+        {
+          title: "Yönetim Paneli",
+          text: "Ürün, kategori, masa ve rezervasyon yönetimini kolaylaştıran özel admin paneli.",
+        },
+        {
+          title: "Rezervasyon Sistemi",
+          text: "Müşterileriniz web siteniz üzerinden rezervasyon talebi bırakabilir.",
+        },
+        {
+          title: "Premium Web Sitesi",
+          text: "Hakkımızda, galeri, iletişim ve rezervasyon sayfalarıyla güçlü kurumsal görünüm.",
+        },
+      ],
+    },
+    whoItsFor: {
+      eyebrow: "Kimler İçin",
+      title: "Kafe, restoran ve premium yeme-içme markaları için",
+      description:
+        "Dijitalde daha güçlü görünmek, menüsünü modernleştirmek ve rezervasyon sürecini kolaylaştırmak isteyen işletmeler için uygundur.",
+      items: [
+        "Kafeler ve butik restoranlar",
+        "Fine dining restoranlar",
+        "Steakhouse, lounge ve beach işletmeleri",
+        "Yabancı müşteriye hitap eden çok dilli işletmeler",
+      ],
+    },
+    benefits: {
+      eyebrow: "Avantajlar",
+      title: "Sadece web sitesi değil, restoran deneyimi",
+      description:
+        "Müşterinin menüye ulaşmasından rezervasyon bırakmasına kadar tüm dijital temas noktalarını güçlendirir.",
+      items: [
+        {
+          title: "Daha profesyonel marka algısı",
+          text: "Premium tasarım diliyle işletmenizin dijital vitrini güçlenir.",
+        },
+        {
+          title: "Kolay menü yönetimi",
+          text: "Ürün ve kategori bilgileri yönetim panelinden güncellenebilir.",
+        },
+        {
+          title: "Çok dilli deneyim",
+          text: "TR, EN ve RU dil desteğiyle yerli ve yabancı müşterilere hitap eder.",
+        },
+        {
+          title: "Mobil öncelikli yapı",
+          text: "QR menü ve public site mobil kullanım için optimize edilir.",
+        },
+      ],
+    },
+    process: {
+      eyebrow: "Süreç",
+      title: "Restoranınız için hızlı ve kontrollü kurulum",
+      items: [
+        {
+          step: "01",
+          title: "İhtiyaç Analizi",
+          text: "İşletmenizin menü, dil, rezervasyon ve sayfa ihtiyaçları belirlenir.",
+        },
+        {
+          step: "02",
+          title: "Tasarım & Kurulum",
+          text: "Markanıza uygun premium arayüz ve teknik altyapı hazırlanır.",
+        },
+        {
+          step: "03",
+          title: "İçerik Girişi",
+          text: "Menü, kategori, görsel ve temel sayfa içerikleri sisteme eklenir.",
+        },
+        {
+          step: "04",
+          title: "Yayın & Destek",
+          text: "Domain, hosting, test ve yayın süreci tamamlanır.",
+        },
+      ],
+    },
+    selectedWork: {
+      eyebrow: "Örnek Çalışmalar",
+      title: "Restoran projeleri ve dijital deneyimler",
+      description:
+        "Yeme-içme sektörüne yönelik hazırladığımız web ve dijital menü örneklerini inceleyin.",
+      portfolioCta: "Tüm projeleri gör",
+    },
+    whyBravix: {
+      eyebrow: "Neden Bravix",
+      title:
+        "Restoran sektörünü sadece tasarım olarak değil, operasyon olarak da düşünüyoruz",
+      items: [
+        "Premium tasarım ve teknik altyapıyı birlikte sunarız.",
+        "Yönetim paneliyle işletme sahibinin kontrolünü artırırız.",
+        "Çok dilli yapı ve mobil deneyimi baştan planlarız.",
+        "Paket mantığıyla net kapsam ve sürdürülebilir destek sunarız.",
+      ],
+    },
+    relatedInsights: {
+      eyebrow: "İçerikler",
+      title: "Restoran dijitalleşmesi hakkında yazılar",
+      description:
+        "Restoran web sitesi, QR menü ve dijital müşteri deneyimi üzerine içerikler.",
+      slugs: [],
+    },
+    faq: {
+      eyebrow: "SSS",
+      title: "Sık sorulan sorular",
+      items: [
+        {
+          question: "QR menü sistemi sipariş alıyor mu?",
+          answer:
+            "Varsayılan yapıda QR menü müşterinin menüyü görüntülemesini sağlar. Sipariş modülü ihtiyaç halinde ayrıca geliştirilebilir.",
+        },
+        {
+          question: "Menüleri biz güncelleyebilir miyiz?",
+          answer:
+            "Evet. Ürün, kategori ve masa bilgileri yönetim paneli üzerinden güncellenebilir.",
+        },
+        {
+          question: "PDF menü sistemi dahil mi?",
+          answer:
+            "PDF menü indirme veya admin panelden PDF yükleme sistemi opsiyonel modül olarak eklenebilir.",
+        },
+      ],
+    },
+    finalCta: {
+      eyebrow: "Restoranınızı Dijitalleştirelim",
+      title: "Modern, çok dilli ve yönetilebilir restoran deneyimi oluşturun",
+      description:
+        "QR menü, rezervasyon sistemi ve premium web sitesiyle işletmenizi dijitalde daha güçlü hale getirelim.",
+      button: "Teklif Al",
     },
   },
 };

@@ -10,7 +10,7 @@ const bundleAnalyzer = withBundleAnalyzer({
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
-  //output: "export",
+  output: "export",
   images: {
     formats: ["image/avif", "image/webp"],
     unoptimized: true,

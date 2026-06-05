@@ -73,7 +73,7 @@ async function fetchFromApi<T>(path: string): Promise<T> {
 }
 
 function getProjectMetaTitle(project: Project) {
-  return project.seoTitle?.trim() || project.title?.trim() || "Project";
+  return project.seoTitle?.trim() || "Project";
 }
 
 function getProjectMetaDescription(project: Project) {

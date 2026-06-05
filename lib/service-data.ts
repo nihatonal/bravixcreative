@@ -14,7 +14,8 @@ export type ServiceSlug =
   | "ecommerce-development"
   | "ui-ux-design"
   | "seo-optimization"
-  | "website-maintenance";
+  | "website-maintenance"
+  | "restaurant-digital-solutions";
 
 const caseStudiesByLocaleAndService: Record<
   Locale,
@@ -78,6 +79,17 @@ const caseStudiesByLocaleAndService: Record<
     "seo-optimization": [],
 
     "website-maintenance": [],
+    "restaurant-digital-solutions": [
+      {
+        title: "Mira Bistro Digital Restaurant System",
+        href: "/en/projects/mira-bistro-digital-restaurant-system/1008/",
+        serviceType: "Restaurant Digital Solutions",
+        image: "/images/projects/mira-bistro.webp",
+        industry: "Food & Beverage",
+        summary:
+          "Premium multilingual restaurant website with QR menu, reservation system and custom admin panel.",
+      },
+    ],
   },
 
   tr: {
@@ -138,6 +150,17 @@ const caseStudiesByLocaleAndService: Record<
     "seo-optimization": [],
 
     "website-maintenance": [],
+    "restaurant-digital-solutions": [
+      {
+        title: "Mira Bistro Digital Restaurant System",
+        href: "/tr/projects/mira-bistro-dijital-restoran-sistemi/1008/",
+        serviceType: "Restoran Dijital Çözümleri",
+        image: "/images/projects/mira-bistro.webp",
+        industry: "Yeme İçme",
+        summary:
+          "QR menü, rezervasyon sistemi, yönetim paneli ve çok dilli premium restoran web sitesi.",
+      },
+    ],
   },
 
   ru: {
@@ -198,12 +221,20 @@ const caseStudiesByLocaleAndService: Record<
     "seo-optimization": [],
 
     "website-maintenance": [],
+    "restaurant-digital-solutions": [
+      {
+        title: "Цифровая ресторанная система Mira Bistro",
+        href: "/ru/projects/tsifrovaya-restorannaya-sistema-mira-bistro/1008/",
+        serviceType: "Цифровые решения для ресторанов",
+        image: "/images/projects/mira-bistro.webp",
+        industry: "Еда и напитки",
+        summary:
+          "Премиальный многоязычный сайт ресторана с QR-меню, системой бронирования и административной панелью.",
+      },
+    ],
   },
 };
 
-export function getCaseStudies(
-  locale: Locale,
-  slug: ServiceSlug
-): CaseStudy[] {
+export function getCaseStudies(locale: Locale, slug: ServiceSlug): CaseStudy[] {
   return caseStudiesByLocaleAndService[locale]?.[slug] ?? [];
 }

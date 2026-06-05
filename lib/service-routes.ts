@@ -12,6 +12,7 @@ export const serviceSlugs: ServiceSlug[] = [
   "ui-ux-design",
   "seo-optimization",
   "website-maintenance",
+  "restaurant-digital-solutions"
 ];
 
 export const serviceRoutes: Record<ServiceSlug, Record<Locale, LocalizedServiceRoute>> = {
@@ -39,6 +40,11 @@ export const serviceRoutes: Record<ServiceSlug, Record<Locale, LocalizedServiceR
     en: { section: "services", slug: "website-maintenance" },
     tr: { section: "hizmetler", slug: "website-bakimi" },
     ru: { section: "uslugi", slug: "podderzhka-sayta" },
+  },
+  "restaurant-digital-solutions": {
+    en: { section: "services", slug: "restaurant-digital-solutions" },
+    tr: { section: "hizmetler", slug: "restoran-dijital-cozumleri" },
+    ru: { section: "uslugi", slug: "tsifrovye-resheniya-dlya-restoranov" },
   },
 };
 

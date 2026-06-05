@@ -5,7 +5,8 @@ export type ServiceSlug =
   | "ecommerce-development"
   | "ui-ux-design"
   | "seo-optimization"
-  | "website-maintenance";
+  | "website-maintenance"
+  | "restaurant-digital-solutions";
 
 export type FaqItem = {
   question: string;

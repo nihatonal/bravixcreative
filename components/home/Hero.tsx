@@ -10,9 +10,9 @@ export default function Hero(): JSX.Element {
       id="home"
       className="relative flex min-h-screen flex-col justify-start px-4 pt-32 lg:pt-44"
     >
-      <div className="absolute  inset-0 z-10 overflow-x-clip overflow-y-hidden">
-        <div className="absolute right-[-4rem] top-0 h-80 w-80 rounded-full bg-bvs-lightPurple opacity-10 blur-3xl" />
-        <div className="absolute bottom-0 left-[-4rem] h-72 w-72 rounded-full bg-bvs-purple opacity-20 blur-2xl" />
+      <div className="absolute pointer-events-none inset-0 z-10 overflow-x-clip overflow-y-hidden">
+        <div className="pointer-events-none absolute right-[-4rem] top-0 h-80 w-80 rounded-full bg-bvs-lightPurple opacity-10 blur-3xl" />
+        <div className="pointer-events-none absolute bottom-0 left-[-4rem] h-72 w-72 rounded-full bg-bvs-purple opacity-20 blur-2xl" />
       </div>
 
       <div className="mx-auto grid max-w-screen-xl grid-cols-1 items-center gap-20 grid-areas-mobile lg:grid-cols-2 lg:grid-areas-desktop">
@@ -32,8 +32,8 @@ export default function Hero(): JSX.Element {
 
         <div className="grid-in-image ml-auto hidden lg:block">
           <div className="relative w-full max-w-lg">
-            <div className="absolute -left-4 -top-4 h-72 w-72 animate-blob rounded-full bg-bvs-purple opacity-40 blur-xl mix-blend-multiply" />
-            <div className="animation-delay-2000 absolute -bottom-8 right-4 h-72 w-72 animate-blob rounded-full bg-bvs-lightPurple opacity-60 blur-xl mix-blend-multiply" />
+            <div className="pointer-events-none absolute -left-4 -top-4 h-72 w-72 animate-blob rounded-full bg-bvs-purple opacity-40 blur-xl mix-blend-multiply" />
+            <div className="pointer-events-none animation-delay-2000 absolute -bottom-8 right-4 h-72 w-72 animate-blob rounded-full bg-bvs-lightPurple opacity-60 blur-xl mix-blend-multiply" />
 
             <div className="rounded-2xl bg-white p-4 shadow-xl">
               <div className="relative flex aspect-[5/3] min-h-[300px] w-full flex-col items-center overflow-hidden rounded-xl bg-gray-50">

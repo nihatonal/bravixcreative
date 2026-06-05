@@ -33,9 +33,9 @@ export default function ProjectDetails({
           <Link
             href={getProjectsPath(locale)}
             aria-label="Back to portfolio"
-            className="inline-flex items-center justify-center text-bvs-purple hover:underline"
+            className="inline-flex gap-2 items-center justify-center text-bvs-purple hover:underline"
           >
-            ← {t("all")}
+            <span>←</span> {t("all")}
           </Link>
         </div>
 

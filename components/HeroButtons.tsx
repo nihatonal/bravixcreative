@@ -1,11 +1,15 @@
 "use client";
 
+import { getProjectsPath } from "@/lib/project-routes";
 import { ArrowRight, MessageSquare } from "lucide-react";
-import { useTranslations } from "next-intl";
-
+import { useLocale, useTranslations } from "next-intl";
+import Link from "next/link";
+import type { Locale } from "@/i18n/routing";
 
 export default function HeroButtons() {
   const t = useTranslations("hero");
+  const locale = useLocale() as Locale;
+
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: "smooth" });
@@ -17,14 +21,14 @@ export default function HeroButtons() {
 
   return (
     <div className="grid grid-cols-2 gap-4 pt-6 lg:flex">
-      <button
+      <Link
+        href={getProjectsPath(locale)}
         aria-label="portfolio button"
-        onClick={() => handleClick("portfolio", "portfolio")}
         className="flex items-center justify-center gap-2 rounded-[8px] bg-bvs-primary px-4 py-2 text-white hover:bg-bvs-purple"
       >
         {t("cta_1")}
         <ArrowRight className="h-4 w-4" />
-      </button>
+      </Link>
 
       <button
         aria-label="contact button"

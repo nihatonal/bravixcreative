@@ -3,8 +3,7 @@ import type { ServicePagesBySlug } from "./types";
 export const enServices: ServicePagesBySlug = {
   "web-development": {
     meta: {
-      title:
-        "Custom React & Next.js Web Development | Bravix Creative",
+      title: "Custom React & Next.js Web Development | Bravix Creative",
       description:
         "Fast, scalable websites built with React & Next.js. From landing pages to full-stack apps — clean code, strong performance, and real business results. From $799.",
     },
@@ -727,8 +726,7 @@ export const enServices: ServicePagesBySlug = {
 
   "website-maintenance": {
     meta: {
-      title:
-        "Website Maintenance & Support Plans | Bravix Creative",
+      title: "Website Maintenance & Support Plans | Bravix Creative",
       description:
         "Keep your site fast, secure, and up-to-date. Monthly maintenance plans covering performance monitoring, updates, bug fixes, and content changes. From $99/mo.",
     },
@@ -901,6 +899,166 @@ export const enServices: ServicePagesBySlug = {
       description:
         "We can help maintain your website with practical updates, responsive support, technical care, and long-term quality control.",
       button: "Start Website Maintenance",
+    },
+  },
+  "restaurant-digital-solutions": {
+    meta: {
+      title: "Restaurant Digital Solutions | QR Menu, Reservation and Website",
+      description:
+        "QR menu, reservation system, admin panel and modern website solutions for restaurants, cafés and premium hospitality businesses.",
+    },
+    hero: {
+      eyebrow: "Restaurant Digital Solutions",
+      title: "A premium digital experience system for your restaurant",
+      description:
+        "We help modernize your restaurant brand with QR menu, reservation system, multilingual website and a custom admin panel.",
+      primaryCta: "Get a Quote",
+      secondaryCta: "View Projects",
+    },
+    trustStrip: [
+      "QR menu and table management",
+      "Multilingual restaurant website",
+      "Reservation and notification infrastructure",
+    ],
+    whatWeBuild: {
+      eyebrow: "What We Build",
+      title: "We bring your restaurant’s digital needs into one system",
+      description:
+        "We build custom restaurant websites and operation-focused digital systems that never feel like generic templates.",
+      items: [
+        {
+          title: "QR Menu System",
+          text: "A modern digital menu experience with table-based QR codes, categories and product management.",
+        },
+        {
+          title: "Admin Panel",
+          text: "A custom admin panel that simplifies product, category, table and reservation management.",
+        },
+        {
+          title: "Reservation System",
+          text: "Your guests can submit reservation requests directly through your website.",
+        },
+        {
+          title: "Premium Website",
+          text: "A strong brand presence with About, Gallery, Contact and Reservation pages.",
+        },
+      ],
+    },
+    whoItsFor: {
+      eyebrow: "Who It’s For",
+      title: "For cafés, restaurants and premium food & beverage brands",
+      description:
+        "Ideal for businesses that want a stronger digital presence, a modern menu experience and a smoother reservation flow.",
+      items: [
+        "Cafés and boutique restaurants",
+        "Fine dining restaurants",
+        "Steakhouses, lounges and beach venues",
+        "Multilingual businesses serving international guests",
+      ],
+    },
+    benefits: {
+      eyebrow: "Benefits",
+      title: "Not just a website, a restaurant experience",
+      description:
+        "We strengthen every digital touchpoint, from viewing the menu to submitting a reservation request.",
+      items: [
+        {
+          title: "Stronger brand perception",
+          text: "Your digital presence becomes more premium with a refined visual language.",
+        },
+        {
+          title: "Easy menu management",
+          text: "Products and categories can be updated through the admin panel.",
+        },
+        {
+          title: "Multilingual experience",
+          text: "TR, EN and RU language support helps you serve both local and international guests.",
+        },
+        {
+          title: "Mobile-first structure",
+          text: "The QR menu and public website are optimized for mobile usage.",
+        },
+      ],
+    },
+    process: {
+      eyebrow: "Process",
+      title: "A fast and controlled setup for your restaurant",
+      items: [
+        {
+          step: "01",
+          title: "Needs Analysis",
+          text: "We define your menu, language, reservation and page requirements.",
+        },
+        {
+          step: "02",
+          title: "Design & Setup",
+          text: "We prepare a premium interface and technical infrastructure tailored to your brand.",
+        },
+        {
+          step: "03",
+          title: "Content Entry",
+          text: "Menu items, categories, visuals and key page content are added to the system.",
+        },
+        {
+          step: "04",
+          title: "Launch & Support",
+          text: "Domain, hosting, testing and deployment processes are completed.",
+        },
+      ],
+    },
+    selectedWork: {
+      eyebrow: "Selected Work",
+      title: "Restaurant projects and digital experiences",
+      description:
+        "Explore our website and digital menu examples created for the food & beverage industry.",
+      portfolioCta: "View all projects",
+    },
+    whyBravix: {
+      eyebrow: "Why Bravix",
+      title:
+        "We approach restaurants not only from a design perspective, but also from an operational one",
+      items: [
+        "We combine premium design with solid technical infrastructure.",
+        "We increase business control through a dedicated admin panel.",
+        "We plan multilingual structure and mobile experience from the beginning.",
+        "We provide clear scope and sustainable support through package-based delivery.",
+      ],
+    },
+    relatedInsights: {
+      eyebrow: "Insights",
+      title: "Articles about restaurant digitalization",
+      description:
+        "Content about restaurant websites, QR menus and digital customer experience.",
+      slugs: [],
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "Frequently asked questions",
+      items: [
+        {
+          question: "Does the QR menu system take orders?",
+          answer:
+            "By default, the QR menu allows customers to view the menu. An ordering module can be developed separately if needed.",
+        },
+        {
+          question: "Can we update the menu ourselves?",
+          answer:
+            "Yes. Products, categories and table information can be updated through the admin panel.",
+        },
+        {
+          question: "Is the PDF menu system included?",
+          answer:
+            "PDF menu download or admin-based PDF upload can be added as an optional module.",
+        },
+      ],
+    },
+    finalCta: {
+      eyebrow: "Let’s Digitalize Your Restaurant",
+      title:
+        "Create a modern, multilingual and manageable restaurant experience",
+      description:
+        "Let’s strengthen your business digitally with QR menu, reservation system and a premium website.",
+      button: "Get a Quote",
     },
   },
 };

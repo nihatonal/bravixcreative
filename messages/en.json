@@ -83,7 +83,10 @@
     "pricingModel": "Pricing Model",
     "commonMistakes": "Common Mistakes",
     "performanceMetrics": "Performance Metrics",
-    "eyebrow": "Our Expertise"
+    "eyebrow": "Our Expertise",
+    "restaurant":"Restaurant Digital Solutions",
+    "ctaRestaurant":"Заказать сейчас",
+    "restaurantDesc":"QR menu, reservation system, admin panel and premium restaurant website solutions."
   },
   "serviceDetails": {
     "webDev": {

@@ -82,7 +82,10 @@
     "pricingModel": "Fiyatlandırma Modeli",
     "commonMistakes": "Yaygın Hatalar",
     "performanceMetrics": "Performans Ölçütleri",
-    "eyebrow": "Uzmanlığımız"
+    "eyebrow": "Uzmanlığımız",
+    "restaurant":"Restoran Dijital Çözümleri",
+    "ctaRestaurant":"Sipariş ver",
+    "restaurantDesc":"QR menü, rezervasyon sistemi, yönetim paneli ve premium restoran web sitesi çözümleri."
   },
   "serviceDetails": {
     "webDev": {

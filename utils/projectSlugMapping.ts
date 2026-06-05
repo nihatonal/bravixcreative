@@ -1,6 +1,6 @@
 // utils/projectSlugMapping.ts
 
-export type Locale = 'tr' | 'en' | 'ru';
+export type Locale = "tr" | "en" | "ru";
 
 export const projectSlugMapping: Record<string, Record<Locale, string>> = {
   "1001": {
@@ -37,5 +37,15 @@ export const projectSlugMapping: Record<string, Record<Locale, string>> = {
     tr: "ta-travel-web-sitesi",
     en: "ta-travel-web-site",
     ru: "ta-travel-vebsayt",
+  },
+  "1008": {
+    tr: "flora-adinda-peyzaj-web-sitesi",
+    en: "flora-adinda-landscape-design-website",
+    ru: "flora-adinda-landshaftnyy-veb-sayt",
+  },
+  "1009": {
+    tr: "mira-bistro-dijital-restoran-sistemi",
+    en: "mira-bistro-digital-restaurant-system",
+    ru: "tsifrovaya-restorannaya-sistema-mira-bistro",
   },
 };
