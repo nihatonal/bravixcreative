@@ -19,6 +19,7 @@
 
 # production
 /build
+/out
 
 # misc
 .DS_Store
@@ -38,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+bravixcreative.zip
+
+
+# Local archives and backups
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+Thumbs.db

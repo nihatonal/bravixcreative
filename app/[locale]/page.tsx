@@ -16,9 +16,11 @@ export async function generateStaticParams() {
   return ["en", "tr", "ru"].map((locale) => ({ locale }));
 }
 
-export async function generateMetadata(
-  { params }: { params: Promise<{ locale: string }> }
-): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata.home" });
 
@@ -61,7 +63,7 @@ export default async function HomePage({
       {await Pricing()}
       <CTABanner />
       <Skills />
-      {await Testimonials()}
+      <Testimonials />
       <ContactSection />
     </>
   );

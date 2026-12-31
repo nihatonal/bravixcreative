@@ -1,92 +1,135 @@
-'use client';
 
-import { useMemo, useState } from 'react';
-import Link from 'next/link';
-import { Search, X } from 'lucide-react';
-import type { Post } from '@/types/post';
+"use client";
 
+import { useMemo, useState } from "react";
+import Link from "next/link";
+import { Search, X, ArrowUpRight } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
+import type { Post } from "@/types/post";
 
 type BlogHeaderProps = {
   posts: Post[];
 };
 
 const BlogHeader = ({ posts }: BlogHeaderProps) => {
+  const t = useTranslations("blog");
+  const locale = useLocale();
+
   const [searchOpen, setSearchOpen] = useState(false);
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState("");
 
   const results = useMemo(() => {
-    if (query.trim().length <= 1) return [];
+    const normalizedQuery = query
+      .trim()
+      .toLocaleLowerCase(locale);
 
-    const lowerQuery = query.toLowerCase();
+    if (normalizedQuery.length < 2) return [];
 
-    return posts.filter((p) => {
-      const titleMatch = p.title.toLowerCase().includes(lowerQuery);
-      const excerptMatch = p.excerpt?.toLowerCase().includes(lowerQuery);
-      const tagsMatch = p.tags?.some((t) =>
-        t.title?.toLowerCase().includes(lowerQuery)
-      );
+    return posts.filter((post) => {
+      const searchableContent = [
+        post.title,
+        post.excerpt,
+        post.category?.title,
+        ...(post.tags ?? []).map((tag) => tag.title),
+      ]
+        .filter(Boolean)
+        .join(" ")
+        .toLocaleLowerCase(locale);
 
-      return titleMatch || excerptMatch || tagsMatch;
+      return searchableContent.includes(normalizedQuery);
     });
-  }, [query, posts]);
+  }, [query, posts, locale]);
 
   return (
-    <header className="fixed top-18 -right-4 md:right-2 min-w-72 z-[99]">
-      <nav className="editorial-container flex h-16 items-center justify-end">
+    <header className="editorial-container">
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-border py-4">
 
-        <div className="flex items-center gap-6">
-          <button
-            onClick={() => setSearchOpen(!searchOpen)}
-            className="flex h-9 w-9 items-center justify-center rounded-full text-muted-foreground transition-colors bg-secondary hover:text-foreground"
-            aria-label="Toggle search"
-            type="button"
-          >
-            {searchOpen ? <X className="h-4 w-4" /> : <Search className="h-4 w-4" />}
-          </button>
+        {/* Editorial identity */}
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-primary">
+            Bravix Insights
+          </p>
+
+          <p className="mt-1.5 text-sm text-muted-foreground">
+            {t("editorialDescription")}
+          </p>
         </div>
-      </nav>
+
+        {/* Search */}
+        <button
+          type="button"
+          onClick={() => setSearchOpen((prev) => !prev)}
+          aria-label={t("searchArticles")}
+          aria-expanded={searchOpen}
+          aria-controls="blog-search-panel"
+          className="inline-flex items-center gap-3 rounded-full border border-border bg-background px-4 py-2.5 text-sm text-muted-foreground transition-colors hover:border-primary/40 hover:text-foreground"
+        >
+          {searchOpen ? (
+            <X className="h-4 w-4" />
+          ) : (
+            <Search className="h-4 w-4" />
+          )}
+
+          <span>
+            {searchOpen ? t("closeSearch") : t("searchArticles")}
+          </span>
+        </button>
+      </div>
 
       {searchOpen && (
-        <div className="border-t border-border bg-background">
-          <div className="editorial-container py-4">
+        <div
+          id="blog-search-panel"
+          className="border-b border-border py-6"
+        >
+          <div className="relative">
+            <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
+
             <input
               type="search"
-              placeholder="Search articles, topics, tags..."
+              aria-label={t("searchArticles")}
+              placeholder={t("searchPlaceholder")}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="newsletter-input"
               autoFocus
+              className="w-full rounded-xl border border-border bg-background py-4 pl-12 pr-4 text-sm outline-none transition-colors focus:border-primary"
             />
+          </div>
 
-            {results.length > 0 && (
-              <div className="mt-3 space-y-2">
-                {results.slice(0, 5).map((post) => (
-                  <Link
-                    key={post._id}
-                    href={`/blog/${post.slug}`}
-                    onClick={() => {
-                      setSearchOpen(false);
-                      setQuery('');
-                    }}
-                    className="block rounded-md p-3 transition-colors hover:bg-secondary"
-                  >
+          {results.length > 0 && (
+            <div className="mt-4 divide-y divide-border">
+              {results.slice(0, 6).map((post) => (
+                <Link
+                  key={post._id}
+                  href={`/${post.lang ?? locale}/blog/${post.slug}`}
+                  onClick={() => {
+                    setSearchOpen(false);
+                    setQuery("");
+                  }}
+                  className="group flex items-center justify-between gap-4 rounded-lg p-4 transition-colors hover:bg-secondary"
+                >
+                  <div className="min-w-0">
                     <p className="font-serif text-lg font-semibold text-foreground">
                       {post.title}
                     </p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      {post.excerpt?.slice(0, 100) || 'No description'}...
-                    </p>
-                  </Link>
-                ))}
-              </div>
-            )}
 
-            {query.length > 1 && results.length === 0 && (
-              <p className="mt-3 text-sm text-muted-foreground">
-                No articles found for &quot;{query}&quot;
-              </p>
-            )}
-          </div>
+                    {post.excerpt && (
+                      <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">
+                        {post.excerpt}
+                      </p>
+                    )}
+                  </div>
+
+                  <ArrowUpRight className="h-4 w-4 shrink-0 text-muted-foreground transition-colors group-hover:text-primary" />
+                </Link>
+              ))}
+            </div>
+          )}
+
+          {query.trim().length > 1 && results.length === 0 && (
+            <p className="mt-4 text-sm text-muted-foreground">
+              {t("noSearchResults")}
+            </p>
+          )}
         </div>
       )}
     </header>

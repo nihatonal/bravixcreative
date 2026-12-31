@@ -276,12 +276,9 @@ export default function PortfolioClient({
                       ))}
                     </div>
 
-                    <Link
-                      href={getProjectPath(locale, project.slug)}
-                      className="mt-auto flex items-center gap-1 text-sm text-bvs-blue transition-colors hover:opacity-80"
-                    >
+                    <span className="mt-auto flex items-center gap-1 text-sm text-bvs-blue transition-colors hover:opacity-80">
                       {viewProjectLabel} <ExternalLink size={14} />
-                    </Link>
+                    </span>
                   </CardContent>
                 </Card>
               </Link>

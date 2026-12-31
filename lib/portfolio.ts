@@ -1,5 +1,10 @@
 import { portfolioData, type Project } from "@/constants/portfolioData";
 
+const FEATURED_PROJECT_IDS = [
+  "1016", // SUUL
+  "1015", // FiloDesk
+  "1014", // Yetiş Ajans
+];
 
 export type PortfolioCardProject = {
   id: string | number;
@@ -10,6 +15,7 @@ export type PortfolioCardProject = {
   type: string;
   technologies: string[];
   image: string;
+  coverImage?: string;
 };
 
 export function getProjectsByLocale(locale: string): Project[] {
@@ -19,7 +25,7 @@ export function getProjectsByLocale(locale: string): Project[] {
 }
 
 export function mapProjectsToCards(
-  projects: Project[]
+  projects: Project[],
 ): PortfolioCardProject[] {
   return projects.map((project) => ({
     id: project.id,
@@ -29,19 +35,28 @@ export function mapProjectsToCards(
     category: project.category,
     type: project.type,
     technologies: project.technologies ?? [],
-    image: project.images?.[0] || "/placeholder.svg",
+    image:
+      project.coverImage?.trim() || project.images?.[0] || "/placeholder.svg",
+    coverImage:
+      project.coverImage?.trim() || project.images?.[0] || "/placeholder.svg",
   }));
 }
 
 export function getPortfolioCardProjects(
-  locale: string
+  locale: string,
 ): PortfolioCardProject[] {
   return mapProjectsToCards(getProjectsByLocale(locale));
 }
 
 export function getPortfolioPreviewProjects(
   locale: string,
-  limit = 3
+  limit = 3,
 ): PortfolioCardProject[] {
-  return [...getPortfolioCardProjects(locale)].reverse().slice(0, limit);
+  const projects = getPortfolioCardProjects(locale);
+
+  return FEATURED_PROJECT_IDS.map((id) =>
+    projects.find((project) => String(project.id) === id),
+  )
+    .filter((project): project is PortfolioCardProject => project !== undefined)
+    .slice(0, limit);
 }

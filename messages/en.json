@@ -1,4 +1,3 @@
-
 {
   "metadata": {
     "home": {
@@ -15,15 +14,24 @@
     }
   },
   "hero": {
+    "eyebrow": "Independent Digital Studio",
     "title": {
-      "part1": "Turning ",
-      "part2": "ideas",
-      "part3": "into digital realities"
+      "part1": "We build",
+      "part2": "digital products",
+      "part3": "that move businesses forward."
     },
-    "description": "Custom web development and design solutions that help your brand stand out in the digital world.",
-    "cta_1": "View My Work",
-    "cta_2": "Contact Me",
-    "scroll": "Scroll"
+    "description": "Custom software, premium websites and e-commerce experiences. Designed with purpose. Built for growth.",
+    "cta_1": "Explore Our Work",
+    "cta_2": "Start a Project",
+    "scroll": "Scroll",
+    "showcase": "Selected Projects",
+    "showcaseCaption": "Designed & developed by Bravix Creative",
+    "technologies": "Built with modern technologies",
+    "capabilities": {
+      "software": "Custom Software",
+      "web": "Web Development",
+      "ecommerce": "E-commerce"
+    }
   },
   "nav": {
     "home": "Home",
@@ -84,9 +92,9 @@
     "commonMistakes": "Common Mistakes",
     "performanceMetrics": "Performance Metrics",
     "eyebrow": "Our Expertise",
-    "restaurant":"Restaurant Digital Solutions",
-    "ctaRestaurant":"Заказать сейчас",
-    "restaurantDesc":"QR menu, reservation system, admin panel and premium restaurant website solutions."
+    "restaurant": "Restaurant Digital Solutions",
+    "ctaRestaurant": "Заказать сейчас",
+    "restaurantDesc": "QR menu, reservation system, admin panel and premium restaurant website solutions."
   },
   "serviceDetails": {
     "webDev": {
@@ -137,12 +145,7 @@
         "Visual design",
         "Handoff to development"
       ],
-      "technologies": [
-        "Figma",
-        "Adobe XD",
-        "Sketch",
-        "Prototyping tools"
-      ]
+      "technologies": ["Figma", "Adobe XD", "Sketch", "Prototyping tools"]
     },
     "seo": {
       "title": "SEO Optimization",
@@ -462,10 +465,29 @@
     "cta_text": "Weekly insights on design systems, typography, and the craft of digital product design.",
     "cta_button": "Subscribe",
     "cta_input": "your@email.com",
-    "read": "min read",
     "views": "views",
     "planTitle": "On this page",
     "related": "You may also like",
-    "readArticle": "Read Article"
+    "readArticle": "Read Article",
+    "featuredArticle": "Featured Article",
+    "editorialDescription": "Insights on technology, design and digital business.",
+    "searchArticles": "Search articles",
+    "closeSearch": "Close search",
+    "searchPlaceholder": "Search articles, topics and tags...",
+    "noSearchResults": "No matching articles found.",
+    "read": "min read",
+    "newsletterEmail": "Your email address",
+    "newsletterSubmitting": "Subscribing...",
+    "newsletterSuccessTitle": "Subscription successful",
+    "newsletterSuccess": "You have successfully subscribed. Thank you!",
+    "newsletterErrorTitle": "Subscription failed",
+    "newsletterError": "Unable to complete your subscription. Please try again.",
+    "articleContents": "In this article",
+    "articleCtaTitle": "Let's build your next digital advantage.",
+    "articleCtaDescription": "Move your business forward with custom software, professional web design and e-commerce solutions. Together, we can build the right solution for your business.",
+    "articleCtaButton": "Let's discuss your project",
+    "articleCtaPortfolio": "Explore our work",
+    "backToBlog": "Back to blog",
+    "allArticles": "Explore all articles"
   }
 }

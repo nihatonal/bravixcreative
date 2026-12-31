@@ -14,15 +14,24 @@
     }
   },
   "hero": {
+    "eyebrow": "Bağımsız Dijital Stüdyo",
     "title": {
-      "part1": "Fikirleri ",
-      "part2": "dijital",
-      "part3": "dünyaya taşıyoruz"
+      "part1": "İşletmeleri ileriye taşıyan",
+      "part2": "dijital ürünler",
+      "part3": "geliştiriyoruz."
     },
-    "description": "Markanızı dijital dünyada öne çıkarmak için özel web geliştirme ve tasarım çözümleri.",
-    "cta_1": "Projelerim",
-    "cta_2": "İletişime Geç",
-    "scroll": "Kaydır"
+    "description": "İşletmenize özel yazılımlar, premium web siteleri ve e-ticaret deneyimleri. İhtiyaçlarınıza göre tasarlanır, büyümeniz için geliştirilir.",
+    "cta_1": "Projelerimizi Keşfedin",
+    "cta_2": "Projenizi Başlatalım",
+    "scroll": "Kaydır",
+    "showcase": "Seçili Projeler",
+    "showcaseCaption": "Bravix Creative tarafından tasarlandı ve geliştirildi",
+    "technologies": "Modern teknolojilerle geliştirildi",
+    "capabilities": {
+      "software": "Özel Yazılım",
+      "web": "Web Geliştirme",
+      "ecommerce": "E-ticaret"
+    }
   },
   "nav": {
     "home": "Anasayfa",
@@ -83,9 +92,9 @@
     "commonMistakes": "Yaygın Hatalar",
     "performanceMetrics": "Performans Ölçütleri",
     "eyebrow": "Uzmanlığımız",
-    "restaurant":"Restoran Dijital Çözümleri",
-    "ctaRestaurant":"Sipariş ver",
-    "restaurantDesc":"QR menü, rezervasyon sistemi, yönetim paneli ve premium restoran web sitesi çözümleri."
+    "restaurant": "Restoran Dijital Çözümleri",
+    "ctaRestaurant": "Sipariş ver",
+    "restaurantDesc": "QR menü, rezervasyon sistemi, yönetim paneli ve premium restoran web sitesi çözümleri."
   },
   "serviceDetails": {
     "webDev": {
@@ -383,14 +392,7 @@
       "description": "Bravix Creative hizmetlerini kullanmadan önce lütfen hizmet şartlarımızı dikkatlice okuyun."
     },
     "title": "Hizmet Şartları",
-    "sectionOrder": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "sectionOrder": ["0", "1", "2", "3", "4", "5"],
     "sections": {
       "0": {
         "heading": "1. Kabul",
@@ -424,14 +426,7 @@
       "description": "Web sitemizin çerez kullanımına dair detaylı bilgiye buradan ulaşabilirsiniz."
     },
     "title": "Çerez Politikası",
-    "sectionOrder": [
-      "0",
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "sectionOrder": ["0", "1", "2", "3", "4", "5"],
     "sections": {
       "0": {
         "heading": "1. Çerez Nedir?",
@@ -476,10 +471,29 @@
     "cta_text": "Tasarım sistemleri, tipografi ve dijital ürün tasarımı üzerine haftalık içgörüler.",
     "cta_button": "Abone Ol",
     "cta_input": "eposta@ornek.com",
-    "read": "dk okuma",
     "views": "görüntülenme",
     "planTitle": "Bu sayfada",
     "related": "Benzer Yazılar",
-    "readArticle": "Yazıyı Oku"
+    "readArticle": "Yazıyı Oku",
+    "featuredArticle": "Öne Çıkan Makale",
+    "editorialDescription": "Teknoloji, tasarım ve dijital iş dünyasına dair içgörüler.",
+    "searchArticles": "Makalelerde ara",
+    "closeSearch": "Aramayı kapat",
+    "searchPlaceholder": "Makale, konu veya etiket ara...",
+    "noSearchResults": "Aramanıza uygun makale bulunamadı.",
+    "read": "dk okuma",
+    "newsletterEmail": "E-posta adresiniz",
+    "newsletterSubmitting": "Kaydediliyor...",
+    "newsletterSuccessTitle": "Abonelik tamamlandı",
+    "newsletterSuccess": "Aboneliğiniz başarıyla tamamlandı. Teşekkür ederiz!",
+    "newsletterErrorTitle": "Abonelik başarısız",
+    "newsletterError": "Abonelik tamamlanamadı. Lütfen tekrar deneyin.",
+    "articleContents": "Bu makalede",
+    "articleCtaTitle": "İşletmenizin bir sonraki dijital adımını birlikte atalım.",
+    "articleCtaDescription": "Özel yazılım, profesyonel web tasarımı ve e-ticaret çözümleriyle işinizi ileriye taşıyalım. İhtiyaçlarınıza uygun çözümü birlikte geliştirelim.",
+    "articleCtaButton": "Projenizi konuşalım",
+    "articleCtaPortfolio": "Projelerimizi inceleyin",
+    "backToBlog": "Blog sayfasına dön",
+    "allArticles": "Tüm yazıları keşfet"
   }
 }

@@ -4,7 +4,7 @@ export interface ProjectTestimonial {
   company?: string;
 }
 
-export interface ProjectAdminPanel {
+export interface ProjectCaseStudySection {
   title?: string;
   content: string;
 }
@@ -47,9 +47,16 @@ export interface Project {
   process?: string;
   results?: string[];
 
+  // Extended case study sections
+  platformArchitecture?: ProjectCaseStudySection;
+  personnelPortal?: ProjectCaseStudySection;
+  customerPortal?: ProjectCaseStudySection;
+  adminPanel?: ProjectCaseStudySection;
+  pwaExperience?: ProjectCaseStudySection;
+  growthInfrastructure?: ProjectCaseStudySection;
+
   // Conversion / trust
   testimonial?: ProjectTestimonial;
-  adminPanel?: ProjectAdminPanel;
   faq?: ProjectFaqItem[];
 
   // Media / links

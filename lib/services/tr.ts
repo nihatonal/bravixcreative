@@ -366,185 +366,202 @@ export const trServices: ServicePagesBySlug = {
   },
   "ecommerce-development": {
     meta: {
-      title: "React ile Özel E-Ticaret Sitesi Geliştirme | Bravix Creative",
+      title: "Özel E-Ticaret & Shopify Geliştirme | Bravix Creative",
       description:
-        "Hızlı ödeme, güvenli altyapı ve mobil öncelikli tasarımla ölçeklenebilir online mağazalar. React & Next.js ile yüksek dönüşüm. 799$'dan başlar.",
+        "Performans, dönüşüm, mobil kullanılabilirlik ve ölçeklenebilir büyüme odaklı özel Shopify mağazaları ve modern e-ticaret deneyimleri.",
     },
+
     hero: {
-      eyebrow: "E-ticaret Geliştirme",
+      eyebrow: "E-Ticaret & Shopify Geliştirme",
       title:
-        "Satış için tasarlanan online mağazalar için e-ticaret geliştirme.",
+        "Ziyaretleri satışa dönüştürmek için tasarlanmış e-ticaret deneyimleri.",
       description:
-        "Güveni, ürün keşfini, mobil kullanılabilirliği ve ilk ziyaretten checkout’a kadar satın alma yolculuğunu iyileştiren online mağazalar tasarlıyor ve geliştiriyoruz.",
+        "Ürün keşfi, marka güveni, mobil kullanılabilirlik ve dönüşüm odaklı özel Shopify mağazaları ve modern e-ticaret deneyimleri tasarlıyor ve geliştiriyoruz.",
       primaryCta: "Mağazanızı Konuşalım",
-      secondaryCta: "Projeleri Gör",
+      secondaryCta: "Projeleri İncele",
     },
+
     trustStrip: [
-      "Dönüşüm odaklı storefront yapısı.",
-      "Net satın alma akışı ve mobil uyumlu uygulama.",
-      "Büyüyen ürün katalogları için ölçeklenebilir mimari.",
+      "Özel Shopify geliştirme ve mağaza tasarımı.",
+      "Dönüşüm odaklı, mobil öncelikli alışveriş deneyimleri.",
+      "Büyüyen ürün ve koleksiyonlar için ölçeklenebilir yapılar.",
     ],
+
     whatWeBuild: {
       eyebrow: "Neler Geliştiriyoruz",
-      title: "Güven, netlik ve aksiyon için oluşturulan e-ticaret deneyimleri.",
+      title:
+        "Markanız ve müşterileriniz etrafında şekillenen e-ticaret deneyimleri.",
       description:
-        "Ürün keşfinden checkout akışına kadar müşterilerin ürünü daha hızlı anlamasını ve daha güvenle satın almasını sağlayan dijital mağazalar geliştiriyoruz.",
+        "Özel Shopify mağazalarından ürün keşfi ve sepet deneyimine kadar, alışverişi anlaşılır, etkileyici ve kolay tamamlanabilir hale getiren online mağazalar oluşturuyoruz.",
       items: [
         {
-          title: "Özel Storefront’lar",
-          text: "Ürün keşfini, marka güvenini ve satın alma güvenini destekleyen temiz ve premium e-ticaret siteleri.",
+          title: "Özel Shopify Mağazaları",
+          text: "Markanıza, ürünlerinize, müşterilerinize ve ticari hedeflerinize özel olarak tasarlanmış Shopify mağazaları.",
         },
         {
-          title: "Ürün Sayfası Tasarımı",
-          text: "Kullanıcıların ürünü daha hızlı değerlendirmesine ve kararsızlığın azalmasına yardımcı olan yapılandırılmış ürün sayfaları.",
+          title: "Tema Özelleştirme",
+          text: "Standart şablonların ötesine geçen; özel bölümler, düzenler ve etkileşimlerle geliştirilen Shopify tema ve Liquid özelleştirmeleri.",
         },
         {
-          title: "Checkout Akışı İyileştirmeleri",
-          text: "Sürtünmeyi azaltan ve daha güçlü dönüşümü destekleyen sadeleştirilmiş satın alma yolculukları.",
+          title: "Ürün & Koleksiyon Deneyimi",
+          text: "Müşterilerin ürünleri daha hızlı keşfetmesini ve değerlendirmesini sağlayan net ürün sayfaları, koleksiyonlar, navigasyon, filtreler ve içerik yapıları.",
         },
         {
-          title: "Ölçeklenebilir Ticaret Yapıları",
-          text: "Ürünler, koleksiyonlar ve operasyonlar büyüdükçe yönetilebilir kalacak mağaza mimarisi.",
+          title: "Sepet & Alışveriş Deneyimi",
+          text: "Ödeme öncesindeki sürtünmeyi azaltmak için tasarlanmış akıcı sepete ekleme, sepet paneli, mobil alışveriş ve satın alma akışları.",
         },
       ],
     },
+
     whoItsFor: {
       eyebrow: "Kimler İçin",
       title:
-        "Daha güçlü bir online mağaza deneyimine ihtiyaç duyan markalar için.",
+        "Standart bir online mağazadan daha fazlasını isteyen markalar için.",
       description:
-        "Bu hizmet; daha temiz, hızlı, güvenilir ve müşteri kararlarını destekleyen bir online mağaza isteyen markalar için uygundur.",
+        "E-ticaret hizmetimiz; özgün bir mağaza deneyimi, daha güçlü bir alışveriş UX'i ve ürünleriyle birlikte büyüyebilecek bir platform isteyen işletmeler için tasarlanmıştır.",
       items: [
-        "Yeni online mağaza açan markalar.",
-        "Eski e-ticaret sitesini yenilemek isteyen işletmeler.",
-        "Trafiği olan ama dönüşümü zayıf mağazalar.",
-        "Daha iyi mobil alışveriş deneyimi isteyen ürün odaklı markalar.",
-        "Daha net ürün yapısı ve kolay yönetim isteyen büyüyen kataloglar.",
+        "Yeni bir Shopify mağazası açan markalar.",
+        "Standart Shopify tema görünümünün ötesine geçmek isteyen işletmeler.",
+        "Daha güçlü bir tasarım ve alışveriş deneyimine ihtiyaç duyan mevcut mağazalar.",
+        "Mobil ticaret ve dönüşüm odaklı ürün markaları.",
+        "Ölçeklenebilir koleksiyon ve içerik yapılarına ihtiyaç duyan büyüyen mağazalar.",
       ],
     },
+
     benefits: {
-      eyebrow: "Faydalar",
-      title: "Güveni, akışı ve dönüşümü iyileştiren online mağaza.",
+      eyebrow: "Avantajlar",
+      title:
+        "Ürün keşfinden ödeme aşamasına kadar daha güçlü bir mağaza deneyimi.",
       description:
-        "Güçlü bir e-ticaret sitesi, müşterilerin ürünü kolay bulmasını, değeri anlamasını ve gereksiz sürtünme olmadan satın almasını sağlar.",
+        "Alışveriş deneyiminin her adımı, müşterilerin doğru ürünü bulmasına, değerini anlamasına ve satın alma kararına güvenle ilerlemesine yardımcı olmalıdır.",
       items: [
+        {
+          title: "Özgün Marka Deneyimi",
+          text: "Marka kimliğiniz ve ürün konumlandırmanız etrafında şekillenen bir mağazayla standart e-ticaret şablonlarının ötesine geçin.",
+        },
         {
           title: "Daha İyi Ürün Keşfi",
-          text: "Net navigasyon, ürün hiyerarşisi ve koleksiyon yapısı müşterilerin aradığını daha hızlı bulmasına yardımcı olur.",
+          text: "Doğru kurgulanmış navigasyon, koleksiyonlar, ürün hiyerarşisi ve merchandising yapısı müşterilerin ilgili ürünleri daha hızlı bulmasını sağlar.",
         },
         {
-          title: "Daha Güçlü Satın Alma Güveni",
-          text: "Daha iyi ürün sayfaları, görseller, mesajlar ve layout satın alma öncesi kararsızlığı azaltır.",
+          title: "Mobil Öncelikli Alışveriş",
+          text: "Responsive tasarım, dokunmatik kullanıma uygun etkileşimler ve odaklanmış alışveriş akışları mobil cihazlarda daha güçlü bir deneyim sunar.",
         },
         {
-          title: "Daha Temiz Mobil Deneyim",
-          text: "Responsive tasarım ve mobil öncelikli düşünce, müşterilerin en çok kullandığı cihazlarda alışverişi kolaylaştırır.",
-        },
-        {
-          title: "Ölçeklenebilir Mağaza Temeli",
-          text: "Mağaza; ürün, sayfa ve özellikler büyüdükçe gereksiz karmaşa yaratmadan gelişecek şekilde yapılandırılır.",
+          title: "Büyümeye Hazır",
+          text: "Esnek ürün, koleksiyon, içerik ve tema yapıları işletmeniz büyüdükçe mağazanızı genişletmeyi kolaylaştırır.",
         },
       ],
     },
+
     process: {
       eyebrow: "Süreç",
-      title: "Dönüşüm ve sürdürülebilirlik üzerine kurulu pratik iş akışı.",
+      title: "Mağaza stratejisinden kusursuz bir alışveriş deneyimine.",
       items: [
         {
           step: "01",
           title: "Mağaza Stratejisi",
-          text: "Ürün yapısını, müşteri yolculuğunu, marka konumlandırmasını ve mağazanın ihtiyaç duyduğu satın alma deneyimini belirleriz.",
+          text: "Ürünlerinizi, koleksiyonlarınızı, müşteri yolculuğunu, marka konumlandırmasını ve mağazanın ticari hedeflerini birlikte tanımlıyoruz.",
         },
         {
           step: "02",
-          title: "UX Planlama",
-          text: "Navigasyon, ürün keşfi, ürün detay sayfaları, sepet davranışı ve checkout akışını netlik odağıyla şekillendiririz.",
+          title: "UX & Görsel Yön",
+          text: "Navigasyonu, ürün keşfini, ürün sayfalarını, sepet davranışını ve alışveriş deneyiminin görsel dilini planlıyoruz.",
         },
         {
           step: "03",
-          title: "Tasarım & Geliştirme",
-          text: "Güçlü teknik temeller ve temiz commerce UX uygulamasıyla responsive storefront tasarlar ve geliştiririz.",
+          title: "Shopify Geliştirme",
+          text: "Shopify, Liquid, yeniden kullanılabilir bölümler, dinamik içerikler ve responsive e-ticaret bileşenleriyle mağazayı geliştiriyor ve özelleştiriyoruz.",
         },
         {
           step: "04",
-          title: "Yayına Alma & Optimizasyon",
-          text: "Mağazayı gerçek müşteri kullanımı, performans ve gelecekteki iyileştirmeler için detaylı test eder ve hazırlarız.",
+          title: "Test & Yayına Alma",
+          text: "Mağazayı yayına hazırlamadan önce responsive davranışı, ürün akışlarını, sepet etkileşimlerini, içerikleri ve mağaza performansını test ediyoruz.",
         },
       ],
     },
+
     selectedWork: {
-      eyebrow: "Seçili İşler",
-      title: "Pratik uygulamayla e-ticaret odaklı projeler.",
+      eyebrow: "Seçili Projeler",
+      title:
+        "Gerçek alışveriş yolculukları için tasarlanmış e-ticaret deneyimleri.",
       description:
-        "Ürün sunumu, kullanılabilirlik, teknik yapı ve iş mantığının bir araya geldiği örnekler.",
-      portfolioCta: "Tüm projeleri gör",
+        "Marka yönü, ürün sunumu, e-ticaret UX'i ve teknik uygulamanın bir araya geldiği projelerimizi keşfedin.",
+      portfolioCta: "Tüm projeleri incele",
     },
+
     whyBravix: {
       eyebrow: "Neden Bravix",
-      title:
-        "E-ticarete stratejik netlik ve kontrollü bir yaklaşımla bakıyoruz.",
+      title: "Gereksiz karmaşıklık olmadan özel e-ticaret çözümleri.",
       items: [
-        "Aşırı yüklü mağaza sayfaları yerine temiz satın alma akışlarına odaklanıyoruz.",
-        "Güven, okunabilirlik, ürün netliği ve mobil davranış için tasarlıyoruz.",
-        "Gelecekte bakım, katalog büyümesi ve ölçeklenmeyi düşünerek geliştiriyoruz.",
-        "Mağazanın nasıl çalıştığı kadar müşteriye nasıl hissettirdiğini de önemsiyoruz.",
+        "Marka odaklı tasarımı pratik e-ticaret UX'i ile birleştiriyoruz.",
+        "Shopify'ı standart mağaza şablonlarının sınırlarının ötesinde özelleştiriyoruz.",
+        "Ürün keşfi, mobil kullanım ve satın alma güveni etrafında tasarım yapıyoruz.",
+        "Gelecekte ürün ve içerik yönetimini kolaylaştıran yeniden kullanılabilir yapılar geliştiriyoruz.",
       ],
     },
+
     relatedInsights: {
-      eyebrow: "İlgili Yazılar",
-      title: "Dönüşüm, UX ve web sitesi büyümesi üzerine faydalı içerikler.",
+      eyebrow: "İlgili İçerikler",
+      title: "Dönüşüm, UX ve dijital büyüme üzerine faydalı içerikler.",
       description:
-        "Online satışları iyileştiren landing page optimizasyonu, müşteri deneyimi ve dijital performans üzerine rehberleri keşfedin.",
+        "Online satışları destekleyen landing page optimizasyonu, müşteri deneyimi ve dijital performans üzerine hazırladığımız rehberleri keşfedin.",
       slugs: [
-        "landing-page-hatalari-2026-seo-donusum-rehberi",
-        "modern-web-siteleri-2026-onemi",
-        "olceklenebilir-design-system-olusturma",
+        "landing-page-mistakes-2026-seo-conversion-guide",
+        "how-to-design-a-high-converting-website-2026",
+        "building-design-systems-that-scale",
       ],
     },
+
     faq: {
       eyebrow: "SSS",
-      title: "E-ticaret projeleri hakkında sık sorulan sorular.",
+      title: "E-ticaret ve Shopify hakkında sık sorulan sorular.",
       items: [
         {
-          question: "Komple online mağaza geliştiriyor musunuz?",
+          question: "Eksiksiz bir Shopify mağazası geliştiriyor musunuz?",
           answer:
-            "Evet. Mağaza yapısı, arayüz tasarımı, geliştirme, ürün sayfası tasarımı ve satın alma akışı dahil tüm e-ticaret deneyimini destekleyebiliriz.",
+            "Evet. Mağaza stratejisi, tasarım, Shopify kurulumu, tema özelleştirme, ürün ve koleksiyon yapısı, responsive geliştirme ve alışveriş UX'i dahil olmak üzere tüm süreci üstlenebiliriz.",
         },
         {
-          question: "Mevcut e-ticaret sitemi iyileştirebilir misiniz?",
+          question: "Hazır Shopify temaları kullanıyor musunuz?",
           answer:
-            "Evet. Ürün sayfalarını yeniden tasarlayabilir, dönüşüm akışını iyileştirebilir, storefront’u modernleştirebilir ve müşteri yolculuğunu güçlendirebiliriz.",
+            "Uygun olduğunda mevcut bir tema üzerinden çalışabiliriz; ancak mağazayı standart bir şablon olarak bırakmak yerine marka kimliğine ve ihtiyaçlarına göre özelleştiririz.",
+        },
+        {
+          question: "Shopify temalarını Liquid ile özelleştirebiliyor musunuz?",
+          answer:
+            "Evet. Liquid, yeniden kullanılabilir bölümler, dinamik içerikler ve özel mağaza bileşenleri kullanarak Shopify temaları geliştiriyor ve özelleştiriyoruz.",
+        },
+        {
+          question: "Mevcut Shopify mağazamı geliştirebilir misiniz?",
+          answer:
+            "Evet. Mağaza tasarımını yenileyebilir, ürün ve koleksiyon sayfalarını geliştirebilir, navigasyonu iyileştirebilir, tema bölümlerini özelleştirebilir ve genel alışveriş deneyimini güçlendirebiliriz.",
         },
         {
           question:
-            "Mobil öncelikli alışveriş deneyimleri üzerinde çalışıyor musunuz?",
+            "Mobil öncelikli alışveriş deneyimleri geliştiriyor musunuz?",
           answer:
-            "Evet. Mobil davranış; layout, navigasyon, ürün sayfaları ve satın alma akışını şekillendirirken temel kriterlerimizden biridir.",
+            "Evet. Navigasyondan ürün keşfine, ürün sayfalarından sepet etkileşimlerine kadar tüm satın alma yolculuğunda mobil kullanıcı deneyimini dikkate alıyoruz.",
         },
         {
-          question:
-            "Ürün sayfası dönüşümünü artırmaya yardımcı olabilir misiniz?",
+          question: "Shopify mağazam ürün sayısı arttıkça ölçeklenebilir mi?",
           answer:
-            "Evet. Ürün sayfası yapısını, görsel hiyerarşiyi, güven sinyallerini, ürün bilgisini ve CTA’ları iyileştirebiliriz.",
+            "Evet. Koleksiyonları, ürün içeriklerini, yeniden kullanılabilir bölümleri ve mağaza mimarisini katalog büyüdükçe yönetilebilir kalacak şekilde yapılandırıyoruz.",
         },
         {
-          question: "Mağaza ileride daha fazla ürünle ölçeklenebilir mi?",
+          question: "SEO altyapısı hizmete dahil mi?",
           answer:
-            "Evet. Ürün yapısı, içerik organizasyonu ve teknik temelleri mağazanın zamanla büyüyebilmesi için planlarız.",
-        },
-        {
-          question: "E-ticaret sayfaları için SEO yapısı dahil mi?",
-          answer:
-            "Evet. Temiz metadata, semantik başlıklar, internal link fırsatları, performans iyileştirmeleri ve yapılandırılmış sayfa organizasyonunu destekleyebiliriz.",
+            "Evet. Metadata, semantik sayfa yapısı, dahili linkleme, görsel optimizasyonu, performans iyileştirmeleri ve e-ticaret SEO'sunun diğer teknik temellerini destekleyebiliriz.",
         },
       ],
     },
+
     finalCta: {
-      eyebrow: "Daha İyi Satalım",
+      eyebrow: "Mağazanızı Birlikte Geliştirelim",
       title:
-        "Daha güçlü hissettiren ve daha net dönüştüren bir e-ticaret sitesine mi ihtiyacınız var?",
+        "Özgün görünen ve kusursuz bir alışveriş deneyimi sunan bir online mağazaya hazır mısınız?",
       description:
-        "Güveni, kullanılabilirliği, ürün netliğini ve uzun vadeli esnekliği artıran premium bir online mağaza geliştirelim.",
+        "İster yeni bir Shopify mağazası kuruyor ister mevcut mağazanızı geliştiriyor olun, markanız, ürünleriniz ve müşterileriniz etrafında şekillenen bir e-ticaret deneyimi oluşturabiliriz.",
       button: "Mağaza Projenizi Başlatın",
     },
   },

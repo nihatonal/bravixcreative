@@ -1,9 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { urlFor } from "@/sanity/lib/image";
-import { Post } from "@/types/post";
-import { Clock, ArrowRight } from "lucide-react";
-import { useTranslations } from "next-intl";
+import type { Post } from "@/types/post";
+import { Clock, ArrowUpRight } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
 
 interface BlogHeroProps {
   post: Post;
@@ -11,72 +11,114 @@ interface BlogHeroProps {
 
 const BlogHero = ({ post }: BlogHeroProps) => {
   const t = useTranslations("blog");
+  const locale = useLocale();
+
   const imageUrl = post.image
-    ? urlFor(post.image).width(1920).height(1080).url()
-    : "";
+    ? urlFor(post.image).width(1600).fit("max").url()
+    : null;
+
+  const href = `/${post.lang ?? locale}/blog/${post.slug}`;
 
   return (
-    <section className="relative overflow-hidden" style={{ minHeight: "75vh" }}>
-      {imageUrl && (
-        <Image
-          src={imageUrl}
-          alt={post.title}
-          fill
-          unoptimized
-          priority
-          className="object-cover"
-          sizes="100vw"
-        />
-      )}
-
+    <section className="editorial-container blog-hero">
       <div
-        className="absolute inset-0"
-        style={{ background: "var(--hero-overlay)" }}
-      />
+        className={`grid items-center gap-8 ${
+          imageUrl
+            ? "lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-10 xl:gap-14"
+            : "grid-cols-1"
+        }`}
+      >
+        {/* Article content */}
+        <div className="min-w-0 hero-enter">
 
-      <div className="editorial-container relative flex h-full items-end pb-16 pt-40">
-        <div className="max-w-3xl min-w-0 animate-fade-up">
-          <span className="mb-4 inline-block rounded-full bg-primary px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary-foreground">
-            {post.category?.title ?? "General"}
-          </span>
+          {/* Featured label */}
+          <div className="mb-4 flex items-center gap-3">
+            <span className="h-px w-8 bg-primary" />
 
-          <h1 className="break-words font-serif text-4xl font-bold leading-tight text-primary-foreground md:text-5xl lg:text-6xl">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+              {t("featuredArticle")}
+            </span>
+          </div>
+
+          {/* Category */}
+          {post.category?.title && (
+            <span className="mb-4 inline-block rounded-full border border-border px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-muted-foreground">
+              {post.category.title}
+            </span>
+          )}
+
+          {/* Title */}
+          <h1 className="blog-hero-title break-words font-serif font-bold tracking-tight text-foreground">
             {post.title}
           </h1>
 
-          <p className="mt-5 break-words text-lg leading-relaxed text-primary-foreground/80 md:text-xl">
-            {post.excerpt}
-          </p>
+          {/* Description */}
+          {post.excerpt && (
+            <p className="blog-hero-description mt-4 max-w-xl break-words text-muted-foreground">
+              {post.excerpt}
+            </p>
+          )}
 
-          <div className="mt-8 flex min-w-0 flex-col gap-5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
-            <div className="flex min-w-0 items-center gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground">
-                {"B&C"}
+          {/* Article metadata */}
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+
+            <div className="flex items-center gap-2.5">
+              <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-[11px] font-bold text-primary">
+                B&C
               </div>
 
-              <div className="min-w-0">
-                <p className="truncate text-sm font-medium text-primary-foreground">
-                  {post.author?.name ?? "Bravix"}
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-1.5 text-sm text-primary-foreground/70">
-              <Clock className="h-3.5 w-3.5 shrink-0" />
-              <span>
-                {post.readingTime} {t("read")}
+              <span className="text-sm font-medium text-foreground">
+                {post.author?.name ?? "Bravix Creative"}
               </span>
             </div>
 
-            <Link
-              href={`/${post.lang ?? "en"}/blog/${post.slug}`}
-              className="group inline-flex w-fit max-w-full items-center gap-2 rounded-full bg-primary-foreground/10 px-6 py-3 text-sm font-medium text-primary-foreground backdrop-blur-sm transition-all hover:bg-primary-foreground/20 sm:ml-auto"
-            >
-              {t("readArticle")}
-              <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
-            </Link>
+            {Boolean(post.readingTime) && (
+              <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
+                <Clock className="h-4 w-4 shrink-0" />
+
+                <span>
+                  {post.readingTime} {t("read")}
+                </span>
+              </div>
+            )}
           </div>
+
+          {/* CTA */}
+          <Link
+            href={href}
+            className="group mt-6 inline-flex items-center gap-4 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:opacity-90"
+          >
+            {t("readArticle")}
+
+            <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </Link>
         </div>
+
+        {/* Featured image */}
+        {imageUrl && (
+          <Link
+            href={href}
+            aria-label={post.title}
+            className="group relative block min-w-0 hero-enter-delayed"
+          >
+            <div className="blog-hero-media relative mx-auto w-full overflow-hidden rounded-2xl bg-secondary/30 shadow-sm ring-1 ring-border">
+
+              <Image
+                src={imageUrl}
+                alt={post.image?.alt || post.title}
+                fill
+                priority
+                unoptimized
+                sizes="(max-width: 1023px) 100vw, (max-width: 1440px) 55vw, 780px"
+                className="object-contain"
+              />
+
+              <div className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-black/40 text-white backdrop-blur-md transition-all duration-300 group-hover:bg-black/70">
+                <ArrowUpRight className="h-5 w-5" />
+              </div>
+            </div>
+          </Link>
+        )}
       </div>
     </section>
   );

@@ -43,5 +43,20 @@
     "tr": "mira-bistro-dijital-restoran-sistemi",
     "en": "mira-bistro-digital-restaurant-system",
     "ru": "tsifrovaya-restorannaya-sistema-mira-bistro"
+  },
+  "1010": {
+    "tr": "erzenler-et-sofrasi-dijital-restoran-sistemi",
+    "en": "erzenler-et-sofrasi-digital-restaurant-system",
+    "ru": "tsifrovaya-restorannaya-sistema-erzenler-et-sofrasi"
+  },
+  "1011": {
+    "tr": "lumea-premium-shopify-cilt-bakim-magazasi",
+    "en": "lumea-premium-shopify-skincare-store",
+    "ru": "lumea-premium-shopify-magazin-kosmetiki"
+  },
+  "1012": {
+    "tr": "lumbia-shopify-fashion-store",
+    "en": "lumbia-shopify-fashion-store",
+    "ru": "lumbia-shopify-fashion-store"
   }
 }

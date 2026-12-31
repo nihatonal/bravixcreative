@@ -1,226 +1,206 @@
-import { Quote, Star } from "lucide-react";
-import Script from "next/script";
-import { getLocale } from "next-intl/server";
-import { Card, CardContent } from "../ui/card";
-import { testimonialsData, TestimonialItem } from "@/constants/testimonialsData";
+"use client";
+import { Quote, ArrowUpRight } from "lucide-react";
+import { useLocale } from "next-intl";
+import { useEffect, useState } from "react";
+import { REVIEW_API } from "@/lib/reviews";
+import {
+  testimonialsData,
+  type TestimonialItem,
+} from "@/constants/testimonialsData";
+
+type ClientReview = {
+  referenceId: number;
+  clientName: string;
+  company: string;
+  language: "en" | "tr" | "ru";
+  content: string;
+  content_en?: string;
+  content_tr?: string;
+  content_ru?: string;
+  rating?: number;
+};
 
 const sectionText = {
   en: {
-    badge: "Client Feedback",
-    title: "What Our Clients Say",
+    eyebrow: "BUILT ON TRUST",
+    title: "Great projects. Lasting relationships.",
     subtitle:
-      "Real feedback from businesses we helped with web design, development, and digital product experiences.",
-    rated: "rated",
-    basedOn: "Based on real project collaboration",
+      "Design, technology and meaningful partnerships across industries.",
+    featured: "FEATURED COLLABORATION",
+    projects: "Explore our work",
   },
   tr: {
-    badge: "Müşteri Yorumları",
-    title: "Müşterilerimiz Ne Diyor?",
+    eyebrow: "GÜVENE DAYALI İŞ BİRLİĞİ",
+    title: "Güçlü projeler. Kalıcı iş birlikleri.",
     subtitle:
-      "Web tasarım, geliştirme ve dijital ürün deneyimi alanında birlikte çalıştığımız markalardan gerçek geri bildirimler.",
-    rated: "puan verdi",
-    basedOn: "Gerçek proje iş birliklerine dayalı yorumlar",
+      "Farklı sektörlerde tasarım, teknoloji ve değer yaratan iş birlikleri.",
+    featured: "ÖNE ÇIKAN İŞ BİRLİĞİ",
+    projects: "Projelerimizi keşfedin",
   },
   ru: {
-    badge: "Отзывы клиентов",
-    title: "Что говорят наши клиенты",
+    eyebrow: "ОСНОВАНО НА ДОВЕРИИ",
+    title: "Сильные проекты. Долгосрочное сотрудничество.",
     subtitle:
-      "Реальные отзывы компаний, с которыми мы работали над веб-дизайном, разработкой и цифровыми продуктами.",
-    rated: "оценка",
-    basedOn: "Основано на реальном сотрудничестве по проектам",
+      "Дизайн, технологии и плодотворное сотрудничество в разных отраслях.",
+    featured: "ИЗБРАННЫЙ ПРОЕКТ",
+    projects: "Наши проекты",
   },
 } as const;
 
 function formatDate(date: string, locale: string) {
-  try {
-    return new Intl.DateTimeFormat(locale, {
-      year: "numeric",
-      month: "long",
-      day: "numeric",
-    }).format(new Date(date));
-  } catch {
-    return date;
-  }
+  return new Intl.DateTimeFormat(locale, {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${date}-01T00:00:00Z`));
 }
 
-function getInitials(name: string) {
-  return name
-    .split(" ")
-    .map((part) => part[0])
-    .filter(Boolean)
-    .slice(0, 2)
-    .join("")
-    .toUpperCase();
-}
-
-function RatingStars({ rating }: { rating: number }) {
-  return (
-    <div className="flex items-center gap-1">
-      {Array.from({ length: 5 }).map((_, index) => (
-        <Star
-          key={index}
-          size={16}
-          className={
-            index < rating
-              ? "fill-bvs-logoX text-bvs-logoX"
-              : "text-gray-300"
-          }
-        />
-      ))}
-    </div>
-  );
-}
-
-function AvatarBadge({ name }: { name: string }) {
-  return (
-    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-bvs-accent/40 to-bvs-primary text-sm font-bold text-white shadow-md">
-      {getInitials(name)}
-    </div>
-  );
-}
-
-function TestimonialCard({
+function ClientCard({
   item,
   locale,
-  ratedLabel,
+  featured,
 }: {
   item: TestimonialItem;
   locale: string;
-  ratedLabel: string;
+  featured: boolean;
 }) {
   return (
-    <Card className="h-full overflow-hidden rounded-2xl border border-[#D9CEC5] bg-white shadow-md transition-all duration-300 hover:shadow-lg">
-      <CardContent className="flex h-full flex-col p-6">
-        <div className="mb-5 flex items-start justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <AvatarBadge name={item.name} />
-            <div>
-              <h3 className="text-lg font-semibold text-bvs-darkColorL">
-                {item.name}
-              </h3>
-              <p className="text-sm text-bvs-mutedText">
-                {item.role} · {item.company}
-              </p>
-            </div>
-          </div>
-
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-bvs-lightPurple/15 text-bvs-purpleDark">
-            <Quote size={18} />
-          </div>
-        </div>
-
-        <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-          <RatingStars rating={item.rating} />
-          <span className="text-xs font-medium text-bvs-mutedText">
-            {item.rating}/5 {ratedLabel}
-          </span>
-        </div>
-
-        <p className="mb-6 flex-grow text-[15px] leading-7 text-bvs-mutedText">
+    <article
+      className={`group flex h-full flex-col rounded-3xl border border-[#ded5ca] p-7 transition duration-300 hover:-translate-y-1 hover:shadow-lg md:p-9 ${featured ? "bg-[#302923] text-white" : "bg-white text-[#302923]"}`}
+    >
+      <div className="mb-7 flex items-center justify-between gap-4">
+        <span className="text-xs font-semibold uppercase tracking-widest text-[#c28a49]">
+          {item.service}
+        </span>
+        {item.approved && (
+          <Quote
+            aria-hidden="true"
+            className="h-8 w-8 shrink-0 text-[#c28a49]"
+            strokeWidth={1.4}
+          />
+        )}
+      </div>
+      {item.approved ? (
+        <blockquote
+          className={`mb-8 flex-1 leading-relaxed ${featured ? "text-xl md:text-2xl" : "text-base"}`}
+        >
           “{item.content}”
+        </blockquote>
+      ) : (
+        <p className="mb-8 flex-1 text-xl font-medium leading-relaxed">
+          {item.projectType}
         </p>
-
-        <div className="mt-auto border-t border-gray-100 pt-4">
-          <div className="mb-3 flex flex-wrap gap-2">
-            <span className="inline-flex items-center rounded-full bg-bvs-lightPurple/15 px-3 py-1 text-xs font-medium text-bvs-purpleDark">
-              {item.service}
-            </span>
-            <span className="inline-flex items-center rounded-full bg-bvs-logoX/15 px-3 py-1 text-xs font-medium text-bvs-darkColorL">
-              {item.projectType}
-            </span>
-          </div>
-
-          <p className="text-xs text-gray-600">
+      )}
+      <div className="mt-auto flex items-center gap-4 border-t border-current/10 pt-5">
+        <div
+          aria-hidden="true"
+          className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#c28a49]/15 font-semibold text-[#c28a49]"
+        >
+          {item.company
+            .split(/\s+/)
+            .map((word) => word[0])
+            .slice(0, 2)
+            .join("")
+            .toUpperCase()}
+        </div>
+        <div className="min-w-0">
+          <h3 className="font-semibold">{item.company}</h3>
+          <p
+            className={`text-sm ${featured ? "text-white/70" : "text-[#75695d]"}`}
+          >
+            {item.approved ? `${item.name} · ` : ""}
             {formatDate(item.date, locale)}
           </p>
         </div>
-      </CardContent>
-    </Card>
+      </div>
+    </article>
   );
 }
 
-export default async function Testimonials() {
-  const locale = (await getLocale()) as "en" | "tr" | "ru";
+export default function Testimonials() {
+  const requestedLocale = useLocale();
+  const locale =
+    requestedLocale === "tr" || requestedLocale === "ru"
+      ? requestedLocale
+      : "en";
+  const t = sectionText[locale];
+  const [reviews, setReviews] = useState<ClientReview[]>([]);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(REVIEW_API, { signal: controller.signal })
+      .then((r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
+      .then((d) => {
+        if (Array.isArray(d.reviews)) setReviews(d.reviews);
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, []);
+  const items = testimonialsData[locale].map((item) => {
+    const review = reviews.find(
+      (r) => r.referenceId === item.id && r.company === item.company,
+    );
 
-  const content = sectionText[locale] ?? sectionText.en;
-  const testimonials = (testimonialsData[locale] || testimonialsData.en).slice(0, 3);
+    if (!review) return item;
 
-  const reviewSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Bravix Creative",
-    url: "https://bravixcreative.com",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: Number(
-        (
-          testimonials.reduce((sum, item) => sum + item.rating, 0) /
-          testimonials.length
-        ).toFixed(1)
-      ),
-      reviewCount: testimonials.length,
-      ratingCount: testimonials.length,
-      bestRating: 5,
-      worstRating: 1,
-    },
-    review: testimonials.map((item) => ({
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: item.name,
-      },
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: item.rating,
-        bestRating: 5,
-        worstRating: 1,
-      },
-      reviewBody: item.content,
-      datePublished: item.date,
-    })),
-  };
+    const quote =
+      review[`content_${locale}`] ||
+      (review.language === locale ? review.content : "");
 
+    if (!quote) return item;
+
+    return {
+      ...item,
+      name: review.clientName,
+      content: quote,
+      approved: true,
+    };
+  });
+  const projectsPath = { en: "projects", tr: "projeler", ru: "proekty" }[
+    locale
+  ];
   return (
     <section
       id="testimonials"
-      className="bg-gradient-to-b from-white to-bvs-gray px-2 py-20 lg:px-20"
+      aria-labelledby="testimonials-heading"
+      className="bg-[#f8f5f0] px-4 py-20 md:py-28"
     >
-      <Script
-        id={`testimonials-schema-${locale}`}
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(reviewSchema),
-        }}
-      />
-
-      <div className="container mx-auto px-4">
-        <div className="mb-12 text-center">
-          <span className="mb-4 inline-flex items-center rounded-full border border-bvs-purple/20 bg-bvs-lightPurple/10 px-4 py-1 text-sm font-medium text-bvs-mutedText">
-            {content.badge}
-          </span>
-
-          <h2 className="mb-4 text-3xl font-bold text-bvs-darkColorL md:text-4xl">
-            {content.title}
-          </h2>
-
-          <p className="mx-auto max-w-2xl leading-7 text-bvs-mutedText">
-            {content.subtitle}
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {testimonials.map((item) => (
-            <TestimonialCard
+      <div className="mx-auto max-w-screen-xl">
+        <header className="mb-12 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-3xl">
+            <p className="mb-4 flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-[#a16b32]">
+              <span className="h-px w-9 bg-[#a16b32]" />
+              {t.eyebrow}
+            </p>
+            <h2
+              id="testimonials-heading"
+              className="text-4xl font-bold tracking-tight text-[#302923] md:text-5xl"
+            >
+              {t.title}
+            </h2>
+            <p className="mt-5 max-w-xl leading-relaxed text-[#75695d]">
+              {t.subtitle}
+            </p>
+          </div>
+          <a
+            href={`/${locale}/${projectsPath}`}
+            className="inline-flex items-center gap-2 self-start text-sm font-semibold text-[#795126] hover:underline lg:self-end"
+          >
+            {t.projects}
+            <ArrowUpRight size={17} aria-hidden="true" />
+          </a>
+        </header>
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-6">
+          {items.map((item, index) => (
+            <div
               key={item.id}
-              item={item}
-              locale={locale}
-              ratedLabel={content.rated}
-            />
+              className={index < 2 ? "lg:col-span-3" : "lg:col-span-2"}
+            >
+              <ClientCard item={item} locale={locale} featured={index === 0} />
+            </div>
           ))}
-        </div>
-
-        <div className="mt-10 text-center">
-          <p className="text-sm text-bvs-mutedText">{content.basedOn}</p>
         </div>
       </div>
     </section>

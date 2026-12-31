@@ -24,9 +24,7 @@ export default async function PortfolioPreview({
           <span className="mb-4 inline-flex items-center rounded-full border border-bvs-purple/20 bg-white/80 px-4 py-1 text-sm font-medium text-bvs-purple shadow-sm backdrop-blur-sm">
             {t("eyebrow")}
           </span>
-          <h2 className="mb-4 text-3xl font-bold md:text-4xl">
-            {t("title")}
-          </h2>
+          <h2 className="mb-4 text-3xl font-bold md:text-4xl">{t("title")}</h2>
           <p className="mx-auto max-w-xl text-gray-600">{t("subtitle")}</p>
         </div>
 
@@ -36,12 +34,12 @@ export default async function PortfolioPreview({
               key={project.id}
               className="flex h-full flex-col overflow-hidden transition-all duration-300 hover:shadow-2xl"
             >
-              <div className="relative h-48 overflow-hidden">
+              <div className="relative aspect-video w-full overflow-hidden">
                 <Image
                   src={project.image}
                   alt={project.title}
                   fill
-                  className="object-cover transition-transform duration-500 hover:scale-110"
+                  className="object-cover object-center transition-transform duration-500 hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
                 <div className="absolute bottom-0 left-0 bg-bvs-purpleDark px-4 py-1 text-sm text-white">
@@ -70,7 +68,7 @@ export default async function PortfolioPreview({
                 </div>
 
                 <Link
-                  href={`/${locale}/projects/${project.slug}/${project.id}`}
+                  href={`/${locale}/projects/${project.slug}`}
                   className="mt-auto flex items-center gap-1 text-sm text-bvs-blue transition-colors hover:opacity-80"
                 >
                   {t("viewProject")} <ExternalLink size={14} />
@@ -82,7 +80,7 @@ export default async function PortfolioPreview({
 
         <div className="mt-10 flex justify-center">
           <Link
-            href={`/${locale}/projects`}
+            href={`/${locale}/${locale === "en" ? "projects" : locale === "tr" ? "projeler" : "proekty"}`}
             className="inline-flex rounded-full border border-bvs-purple px-5 py-2 text-sm font-medium text-bvs-mutedText transition hover:bg-bvs-purple/10"
           >
             {t("viewAllProjects")}

@@ -1,8 +1,16 @@
-'use client'
-import { useState } from "react";
+
+"use client";
+
+import { useState, type FormEvent } from "react";
 import BlogCard from "./BlogCard";
-import { Send } from "lucide-react";
-import { Post } from "@/types/post";
+import {
+  ArrowRight,
+  Mail,
+  Loader2,
+  CheckCircle2,
+  AlertCircle,
+} from "lucide-react";
+import type { Post } from "@/types/post";
 import { useTranslations } from "next-intl";
 import { toast } from "@hooks/toast";
 import axios from "axios";
@@ -13,125 +21,281 @@ type BlogSidebarProps = {
   categories: string[];
   tags: string[];
 };
-const BlogSidebar = ({ popular, latest, categories, tags }: BlogSidebarProps) => {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
-  const t = useTranslations("blog");
-  const contact = useTranslations("contact")
 
-  const handleSubscribe = async (e: React.FormEvent) => {
+type SubscriptionStatus =
+  | "idle"
+  | "loading"
+  | "success"
+  | "error";
+
+const API_URL = (
+  process.env.NEXT_PUBLIC_BACKEND_URL ||
+  "https://bravix-server.vercel.app"
+).replace(/\/+$/, "");
+
+const BlogSidebar = ({
+  popular,
+  latest,
+  categories,
+  tags,
+}: BlogSidebarProps) => {
+  const [email, setEmail] = useState("");
+  const [status, setStatus] =
+    useState<SubscriptionStatus>("idle");
+
+  const t = useTranslations("blog");
+
+  const handleSubscribe = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubscribed(true);
+
+    if (status === "loading") return;
+
+    const normalizedEmail = email.trim();
+
+    if (!normalizedEmail) return;
+
+    setStatus("loading");
 
     try {
-      await axios.post(
-        `https://bravix-server.vercel.app/api/newsletter`,
-        { email }
+      const response = await axios.post(
+        `${API_URL}/api/newsletter`,
+        { email: normalizedEmail },
+        { timeout: 15000 }
       );
 
-      toast({
-        title: contact("submitSuccessTitle", { default: "Successful!" }),
-        description: contact("submitSuccessDesc", {
-          default: "Your email has been saved successfully.",
-        }),
-      });
+      if (
+        response.data?.ok === false ||
+        response.data?.success === false
+      ) {
+        throw new Error("Subscription failed");
+      }
 
+      setStatus("success");
       setEmail("");
-    } catch (err) {
-      console.error(err);
 
       toast({
-        title: contact("submitErrorTitle", { default: "Something went wrong" }),
-        description: contact("submitErrorDesc", {
-          default: "Please try again later.",
-        }),
+        title: t("newsletterSuccessTitle"),
+        description: t("newsletterSuccess"),
       });
-    } finally {
-      setSubscribed(false);
+    } catch (error) {
+      console.error("Newsletter subscription failed:", error);
+
+      setStatus("error");
+
+      toast({
+        title: t("newsletterErrorTitle"),
+        description: t("newsletterError"),
+      });
     }
   };
 
-  return (
-    <aside className="space-y-10">
-      {/* Newsletter */}
-      <div className="rounded-lg border border-border bg-card p-6">
-        <h3 className="font-serif text-xl font-bold text-card-foreground">{t("cta_title")}</h3>
-        <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-          {t("cta_text")}
-        </p>
-        {subscribed ? (
-          <p className="mt-4 text-sm font-medium text-primary">Thank you for subscribing ✓</p>
-        ) : (
-          <form onSubmit={handleSubscribe} className="mt-4 space-y-3">
-            <input
-              type="email"
-              placeholder="your@email.com"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="newsletter-input"
-              required
-            />
-            <button
-              type="submit"
-              className="flex w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-3 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90"
-            >
-              <Send className="h-3.5 w-3.5" />
-              {t("cta_button")}
-            </button>
-          </form>
-        )}
-      </div>
+  const popularPosts = popular.slice(0, 5);
 
-      {/* Popular Posts */}
-      <div>
-        <h3 className="font-serif text-lg font-bold text-foreground mb-4">{t("popular")}</h3>
-        <div className="space-y-4">
-          {popular.map((post) => (
-            <BlogCard key={post._id} post={post} variant="compact" />
-          ))}
+  const latestPosts = latest
+    .filter(
+      (post) =>
+        !popularPosts.some((item) => item._id === post._id)
+    )
+    .slice(0, 3);
+
+  return (
+    <div className="space-y-10">
+
+      {/* Premium newsletter */}
+      <section className="relative overflow-hidden rounded-2xl border border-[#594637] bg-[#2B211B] p-6 text-white md:p-7">
+
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#B78A50]/20 blur-3xl"
+        />
+
+        <div className="relative">
+          <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-[#B78A50]/40 bg-white/5 text-[#D4B17D]">
+            <Mail className="h-5 w-5" />
+          </div>
+
+          <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D4B17D]">
+            Bravix Insights
+          </p>
+
+          <h3 className="mt-3 font-serif text-2xl font-bold leading-tight text-white">
+            {t("cta_title")}
+          </h3>
+
+          <p className="mt-3 text-sm leading-relaxed text-white/70">
+            {t("cta_text")}
+          </p>
+
+          {status === "success" ? (
+            <div
+              role="status"
+              className="mt-6 flex items-start gap-3 rounded-xl border border-white/15 bg-white/5 p-4"
+            >
+              <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#D4B17D]" />
+
+              <p className="text-sm leading-relaxed text-white/90">
+                {t("newsletterSuccess")}
+              </p>
+            </div>
+          ) : (
+            <form
+              onSubmit={handleSubscribe}
+              className="mt-6 space-y-3"
+            >
+              <input
+                type="email"
+                name="email"
+                autoComplete="email"
+                aria-label={t("newsletterEmail")}
+                placeholder={t("newsletterEmail")}
+                value={email}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+
+                  if (status === "error") {
+                    setStatus("idle");
+                  }
+                }}
+                disabled={status === "loading"}
+                required
+                maxLength={254}
+                className="w-full rounded-lg border border-white/15 bg-white/5 px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-white/40 focus:border-[#D4B17D] disabled:opacity-60"
+              />
+
+              <button
+                type="submit"
+                disabled={status === "loading"}
+                className="group flex w-full items-center justify-center gap-2 rounded-lg bg-[#C69A60] px-4 py-3.5 text-sm font-semibold text-[#2B211B] transition-colors hover:bg-[#D4B17D] disabled:cursor-not-allowed disabled:opacity-60"
+              >
+                {status === "loading" ? (
+                  <>
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    {t("newsletterSubmitting")}
+                  </>
+                ) : (
+                  <>
+                    {t("cta_button")}
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  </>
+                )}
+              </button>
+
+              {status === "error" && (
+                <div
+                  role="alert"
+                  className="flex items-start gap-2 text-xs text-red-200"
+                >
+                  <AlertCircle className="h-4 w-4 shrink-0" />
+                  {t("newsletterError")}
+                </div>
+              )}
+            </form>
+          )}
         </div>
-      </div>
+      </section>
+
+      {/* Popular articles */}
+      {popularPosts.length > 0 && (
+        <section>
+          <div className="mb-5 flex items-center gap-3">
+            <h3 className="font-serif text-xl font-bold text-foreground">
+              {t("popular")}
+            </h3>
+            <div className="h-px flex-1 bg-border" />
+          </div>
+
+          <div className="divide-y divide-border">
+            {popularPosts.map((post, index) => (
+              <div
+                key={post._id}
+                className="flex items-start gap-3 py-4 first:pt-0 last:pb-0"
+              >
+                <span
+                  aria-hidden="true"
+                  className="w-6 shrink-0 font-serif text-lg font-medium text-primary/70"
+                >
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+
+                <div className="min-w-0 flex-1">
+                  <BlogCard post={post} variant="compact" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Categories */}
-      <div>
-        <h3 className="font-serif text-lg font-bold text-foreground mb-4">{t("categories")}</h3>
-        <div className="space-y-1.5">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              className="block w-full text-left rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
-            >
-              {cat}
-            </button>
-          ))}
-        </div>
-      </div>
+      {categories.length > 0 && (
+        <section>
+          <div className="mb-4 flex items-center gap-3">
+            <h3 className="font-serif text-xl font-bold text-foreground">
+              {t("categories")}
+            </h3>
+            <div className="h-px flex-1 bg-border" />
+          </div>
 
-      {/* Tags */}
-      <div>
-        <h3 className="font-serif text-lg font-bold text-foreground mb-4">{t("topics")}</h3>
-        <div className="flex flex-wrap gap-2">
-          {tags.map((tag) => (
-            <span
-              key={tag}
-              className="rounded-full border border-border px-3 py-1 text-xs font-medium text-muted-foreground transition-colors hover:border-primary hover:text-primary cursor-pointer"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
-      </div>
+          <div className="divide-y divide-border">
+            {categories.map((category) => (
+              <div
+                key={category}
+                className="flex items-center gap-3 py-3 text-sm text-muted-foreground"
+              >
+                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-primary/70" />
+                <span className="break-words">{category}</span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
-      {/* Latest */}
-      <div>
-        <h3 className="font-serif text-lg font-bold text-foreground mb-4">{t("latest")}</h3>
-        <div className="space-y-4">
-          {latest.slice(0, 3).map((post) => (
-            <BlogCard key={post._id} post={post} variant="compact" />
-          ))}
-        </div>
-      </div>
-    </aside>
+      {/* Topics */}
+      {tags.length > 0 && (
+        <section>
+          <div className="mb-4 flex items-center gap-3">
+            <h3 className="font-serif text-xl font-bold text-foreground">
+              {t("topics")}
+            </h3>
+            <div className="h-px flex-1 bg-border" />
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            {tags.map((tag) => (
+              <span
+                key={tag}
+                className="max-w-full break-words rounded-full border border-border bg-card px-3 py-1.5 text-xs font-medium text-muted-foreground"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Latest articles */}
+      {latestPosts.length > 0 && (
+        <section>
+          <div className="mb-5 flex items-center gap-3">
+            <h3 className="font-serif text-xl font-bold text-foreground">
+              {t("latest")}
+            </h3>
+            <div className="h-px flex-1 bg-border" />
+          </div>
+
+          <div className="divide-y divide-border">
+            {latestPosts.map((post) => (
+              <div
+                key={post._id}
+                className="py-4 first:pt-0 last:pb-0"
+              >
+                <BlogCard post={post} variant="compact" />
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
   );
 };
 

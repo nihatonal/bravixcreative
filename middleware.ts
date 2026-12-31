@@ -5,6 +5,6 @@ export default createMiddleware(routing);
 
 export const config = {
   matcher: [
-    "/((?!api|trpc|_next|_vercel|favicon.ico|robots.txt|sitemap.xml|manifest.json|icons|images|tech|fonts|bravix.png).*)",
+    "/((?!api|trpc|_next|_vercel|favicon.ico|robots.txt|sitemap.xml|manifest.json|icons|studio|images|tech|fonts|bravix.png).*)",
   ],
 };

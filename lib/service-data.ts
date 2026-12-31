@@ -25,7 +25,7 @@ const caseStudiesByLocaleAndService: Record<
     "web-development": [
       {
         title: "TA-Travel Website",
-        href: "/en/projects/ta-travel-web-site/1007/",
+        href: "/en/projects/ta-travel-web-site",
         serviceType: "Corporate Website Development",
         image: "/images/projects/ta-travel_home.webp",
         industry: "Tourism",
@@ -34,7 +34,7 @@ const caseStudiesByLocaleAndService: Record<
       },
       {
         title: "Apartment Hotel Website",
-        href: "/en/projects/apartment-hotel-website-and-admin-panel/1001/",
+        href: "/en/projects/apartment-hotel-website-and-admin-panel",
         serviceType: "Hotel Website Development",
         image: "/images/projects/monihomes_story.webp",
         industry: "Hospitality",
@@ -43,7 +43,7 @@ const caseStudiesByLocaleAndService: Record<
       },
       {
         title: "Fast Food Restaurant Website",
-        href: "/en/projects/fast-food-restaurant-website/1006/",
+        href: "/en/projects/fast-food-restaurant-website",
         serviceType: "Restaurant Website Development",
         image: "/images/projects/quickbite.webp",
         industry: "Food & Beverage",
@@ -55,19 +55,37 @@ const caseStudiesByLocaleAndService: Record<
     "ecommerce-development": [
       {
         title: "Fast Food Restaurant Website",
-        href: "/en/projects/fast-food-restaurant-website/1006/",
+        href: "/en/projects/fast-food-restaurant-website",
         serviceType: "E-commerce / Ordering Experience",
         image: "/images/projects/quickbite.webp",
         industry: "Food & Beverage",
         summary:
           "A streamlined ordering-focused experience designed for modern restaurant brands.",
       },
+      {
+        title: "LUMEA — Premium Shopify Skincare Store",
+        href: "/en/projects/lumea-premium-shopify-skincare-store",
+        serviceType: "Shopify Design & Development",
+        image: "/images/projects/lumea/lumea-cover.webp",
+        industry: "Beauty & Skincare",
+        summary:
+          "A premium Shopify storefront combining custom design, product discovery, mobile-first UX, and conversion-focused shopping flows.",
+      },
+      {
+        title: "LUMBIA — Shopify Fashion Store Redesign",
+        href: "/en/projects/lumbia-shopify-fashion-store",
+        serviceType: "Shopify Redesign & Development",
+        image: "/images/projects/lumbia/lumbia-cover.webp",
+        industry: "Fashion & Accessories",
+        summary:
+          "A real-world Shopify redesign focused on premium product presentation, custom sections, responsive UX, and launch-ready refinement.",
+      },
     ],
 
     "ui-ux-design": [
       {
         title: "Apartment Hotel Website",
-        href: "/en/projects/apartment-hotel-website-and-admin-panel/1001/",
+        href: "/en/projects/apartment-hotel-website-and-admin-panel",
         serviceType: "UI/UX Design",
         image: "/images/projects/monihomes_story.webp",
         industry: "Hospitality",
@@ -82,7 +100,7 @@ const caseStudiesByLocaleAndService: Record<
     "restaurant-digital-solutions": [
       {
         title: "Mira Bistro Digital Restaurant System",
-        href: "/en/projects/mira-bistro-digital-restaurant-system/1008/",
+        href: "/en/projects/mira-bistro-digital-restaurant-system",
         serviceType: "Restaurant Digital Solutions",
         image: "/images/projects/mira-bistro.webp",
         industry: "Food & Beverage",
@@ -96,7 +114,7 @@ const caseStudiesByLocaleAndService: Record<
     "web-development": [
       {
         title: "TA-Travel Website",
-        href: "/tr/projects/ta-travel-web-sitesi/1007/",
+        href: "/tr/projeler/ta-travel-web-sitesi",
         serviceType: "Kurumsal Web Sitesi Geliştirme",
         image: "/images/projects/ta-travel_home.webp",
         industry: "Turizm",
@@ -105,7 +123,7 @@ const caseStudiesByLocaleAndService: Record<
       },
       {
         title: "Apartment Hotel Website",
-        href: "/tr/projects/apart-otel-web-sitesi-ve-yonetici-paneli/1001/",
+        href: "/tr/projeler/apart-otel-web-sitesi-ve-yonetici-paneli",
         serviceType: "Otel Web Sitesi Geliştirme",
         image: "/images/projects/monihomes_story.webp",
         industry: "Konaklama",
@@ -114,7 +132,7 @@ const caseStudiesByLocaleAndService: Record<
       },
       {
         title: "Fast Food Restaurant Website",
-        href: "/tr/projects/fast-food-restoran-web-sitesi/1006/",
+        href: "/tr/projeler/fast-food-restoran-web-sitesi",
         serviceType: "Restoran Web Sitesi Geliştirme",
         image: "/images/projects/quickbite.webp",
         industry: "Yeme İçme",
@@ -125,20 +143,38 @@ const caseStudiesByLocaleAndService: Record<
 
     "ecommerce-development": [
       {
-        title: "Fast Food Restaurant Website",
-        href: "/tr/projects/fast-food-restoran-web-sitesi/1006/",
-        serviceType: "E-ticaret / Sipariş Deneyimi",
+        title: "Fast Food Restoran Web Sitesi",
+        href: "/tr/projeler/fast-food-restaurant-website",
+        serviceType: "E-Ticaret / Online Sipariş Deneyimi",
         image: "/images/projects/quickbite.webp",
-        industry: "Yeme İçme",
+        industry: "Yeme & İçme",
         summary:
-          "Sipariş akışına odaklanan modern ve dönüşüm odaklı bir dijital deneyim.",
+          "Modern restoran markaları için tasarlanmış, hızlı ve kullanıcı odaklı bir online sipariş deneyimi.",
+      },
+      {
+        title: "LUMEA — Premium Shopify Cilt Bakım Mağazası",
+        href: "/tr/projeler/lumea-premium-shopify-cilt-bakim-magazasi",
+        serviceType: "Shopify Tasarım & Geliştirme",
+        image: "/images/projects/lumea/lumea-cover.webp",
+        industry: "Güzellik & Cilt Bakımı",
+        summary:
+          "Özel tasarım, güçlü ürün keşfi, mobil öncelikli UX ve dönüşüm odaklı alışveriş akışlarını bir araya getiren premium bir Shopify mağazası.",
+      },
+      {
+        title: "LUMBIA — Shopify Moda Mağazası Yenileme",
+        href: "/tr/projeler/lumbia-shopify-fashion-store",
+        serviceType: "Shopify Yenileme & Geliştirme",
+        image: "/images/projects/lumbia/lumbia-cover.webp",
+        industry: "Moda & Aksesuar",
+        summary:
+          "Premium ürün sunumu, özel Shopify bölümleri, responsive UX ve yayına hazırlık optimizasyonlarına odaklanan gerçek bir Shopify mağaza yenileme projesi.",
       },
     ],
 
     "ui-ux-design": [
       {
         title: "Apartment Hotel Website",
-        href: "/tr/projects/apart-otel-web-sitesi-ve-yonetici-paneli/1001/",
+        href: "/tr/projeler/apart-otel-web-sitesi-ve-yonetici-paneli",
         serviceType: "UI/UX Tasarımı",
         image: "/images/projects/monihomes_story.webp",
         industry: "Konaklama",
@@ -153,7 +189,7 @@ const caseStudiesByLocaleAndService: Record<
     "restaurant-digital-solutions": [
       {
         title: "Mira Bistro Digital Restaurant System",
-        href: "/tr/projects/mira-bistro-dijital-restoran-sistemi/1008/",
+        href: "/tr/projeler/mira-bistro-dijital-restoran-sistemi",
         serviceType: "Restoran Dijital Çözümleri",
         image: "/images/projects/mira-bistro.webp",
         industry: "Yeme İçme",
@@ -167,7 +203,7 @@ const caseStudiesByLocaleAndService: Record<
     "web-development": [
       {
         title: "TA-Travel Website",
-        href: "/ru/projects/ta-travel-vebsayt/1007/",
+        href: "/ru/proekty/ta-travel-vebsayt",
         serviceType: "Разработка корпоративного сайта",
         image: "/images/projects/ta-travel_home.webp",
         industry: "Туризм",
@@ -176,40 +212,49 @@ const caseStudiesByLocaleAndService: Record<
       },
       {
         title: "Apartment Hotel Website",
-        href: "/ru/projects/veb-sayt-apart-otelya-i-administrativnaya-panel/1001/",
+        href: "/ru/proekty/veb-sayt-apart-otelya-i-administrativnaya-panel",
         serviceType: "Разработка сайта для отеля",
         image: "/images/projects/monihomes_story.webp",
         industry: "Гостиничный бизнес",
         summary:
           "Сайт для гостиничного бизнеса с упором на конверсию и удобную административную часть.",
       },
-      {
-        title: "Fast Food Restaurant Website",
-        href: "/ru/projects/sayt-fastfud-restorana/1006/",
-        serviceType: "Разработка сайта для ресторана",
-        image: "/images/projects/quickbite.webp",
-        industry: "Еда и напитки",
-        summary:
-          "Быстрый и mobile-first сайт, адаптированный под современные ресторанные бренды.",
-      },
     ],
 
     "ecommerce-development": [
       {
-        title: "Fast Food Restaurant Website",
-        href: "/ru/projects/sayt-fastfud-restorana/1006/",
-        serviceType: "E-commerce / Ordering Experience",
+        title: "Сайт ресторана быстрого питания",
+        href: "/ru/proekty/sayt-fastfud-restorana",
+        serviceType: "E-Commerce / Онлайн-заказы",
         image: "/images/projects/quickbite.webp",
-        industry: "Еда и напитки",
+        industry: "Рестораны и общественное питание",
         summary:
-          "Цифровой опыт, ориентированный на быстрый заказ и удобство на мобильных устройствах.",
+          "Удобный и быстрый интерфейс онлайн-заказов, разработанный для современных ресторанных брендов.",
+      },
+      {
+        title: "LUMEA — Премиальный Shopify-магазин косметики",
+        href: "/ru/proekty/lumea-premium-shopify-magazin-kosmetiki",
+        serviceType: "Дизайн и разработка Shopify",
+        image: "/images/projects/lumea/lumea-cover.webp",
+        industry: "Красота и уход за кожей",
+        summary:
+          "Премиальный Shopify-магазин, объединяющий индивидуальный дизайн, удобный поиск товаров, mobile-first UX и продуманный путь к покупке.",
+      },
+      {
+        title: "LUMBIA — Редизайн Shopify-магазина моды",
+        href: "/ru/proekty/lumbia-shopify-fashion-store",
+        serviceType: "Редизайн и разработка Shopify",
+        image: "/images/projects/lumbia/lumbia-cover.webp",
+        industry: "Мода и аксессуары",
+        summary:
+          "Редизайн реального Shopify-магазина с фокусом на премиальную презентацию товаров, кастомные секции, адаптивный UX и подготовку к запуску.",
       },
     ],
 
     "ui-ux-design": [
       {
         title: "Apartment Hotel Website",
-        href: "/ru/projects/veb-sayt-apart-otelya-i-administrativnaya-panel/1001/",
+        href: "/ru/proekty/veb-sayt-apart-otelya-i-administrativnaya-panel",
         serviceType: "UI/UX Design",
         image: "/images/projects/monihomes_story.webp",
         industry: "Гостиничный бизнес",
@@ -224,7 +269,7 @@ const caseStudiesByLocaleAndService: Record<
     "restaurant-digital-solutions": [
       {
         title: "Цифровая ресторанная система Mira Bistro",
-        href: "/ru/projects/tsifrovaya-restorannaya-sistema-mira-bistro/1008/",
+        href: "/ru/proekty/tsifrovaya-restorannaya-sistema-mira-bistro/",
         serviceType: "Цифровые решения для ресторанов",
         image: "/images/projects/mira-bistro.webp",
         industry: "Еда и напитки",

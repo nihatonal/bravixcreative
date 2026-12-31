@@ -366,129 +366,136 @@ export const enServices: ServicePagesBySlug = {
   },
   "ecommerce-development": {
     meta: {
-      title:
-        "Custom E-Commerce Development | React & Next.js Stores | Bravix Creative",
+      title: "Custom E-Commerce & Shopify Development | Bravix Creative",
       description:
-        "Scalable online stores with fast checkout, secure payments, and mobile-first design. Built with React & Next.js for speed and conversions. From $799.",
+        "Custom Shopify stores and modern e-commerce experiences designed for performance, conversion, mobile usability, and scalable growth.",
     },
+
     hero: {
-      eyebrow: "E-commerce Development",
-      title: "E-commerce development services for stores built to sell.",
+      eyebrow: "E-Commerce & Shopify Development",
+      title: "E-commerce experiences designed to turn browsing into buying.",
       description:
-        "We design and develop online stores that improve trust, product discovery, mobile usability, and the buying journey from first visit to checkout.",
+        "We design and develop custom Shopify stores and modern e-commerce experiences focused on product discovery, brand trust, mobile usability, and conversion.",
       primaryCta: "Discuss Your Store",
       secondaryCta: "View Projects",
     },
+
     trustStrip: [
-      "Conversion-focused storefront structure.",
-      "Clear buying flow and mobile-ready execution.",
-      "Scalable architecture for growing product catalogs.",
+      "Custom Shopify development and storefront design.",
+      "Conversion-focused, mobile-first shopping experiences.",
+      "Scalable structures for growing products and collections.",
     ],
+
     whatWeBuild: {
       eyebrow: "What We Build",
-      title: "Commerce experiences made for trust, clarity, and action.",
+      title: "Commerce experiences built around your brand and your customers.",
       description:
-        "From product discovery to checkout flow, we build digital storefronts that help customers understand products faster and buy with more confidence.",
+        "From custom Shopify storefronts to product discovery and cart experiences, we create online stores that make shopping clear, engaging, and easy to complete.",
       items: [
         {
-          title: "Custom Storefronts",
-          text: "Clean, premium e-commerce websites that support product discovery, brand trust, and purchase confidence.",
+          title: "Custom Shopify Stores",
+          text: "Custom-designed Shopify storefronts tailored to your brand, products, customers, and commercial goals.",
         },
         {
-          title: "Product Page Design",
-          text: "Detailed, structured product pages that help users evaluate products faster and reduce hesitation.",
+          title: "Theme Customization",
+          text: "Shopify theme development and Liquid customization that goes beyond standard templates with tailored sections, layouts, and interactions.",
         },
         {
-          title: "Checkout Flow Improvements",
-          text: "Simplified buying journeys that reduce friction and support stronger conversion.",
+          title: "Product & Collection Experience",
+          text: "Clear product pages, collections, navigation, filters, and content structures that help customers discover and evaluate products faster.",
         },
         {
-          title: "Scalable Commerce Structures",
-          text: "Store architecture built to stay manageable as your products, collections, and operations grow.",
+          title: "Cart & Shopping Experience",
+          text: "Streamlined add-to-cart, cart drawer, mobile shopping, and purchase flows designed to reduce friction before checkout.",
         },
       ],
     },
+
     whoItsFor: {
       eyebrow: "Who It’s For",
-      title: "Built for brands that need a stronger online store experience.",
+      title: "Built for brands that want more than a standard online store.",
       description:
-        "Our e-commerce development service is ideal for brands that want a cleaner, faster, and more trustworthy store that supports real customer decisions.",
+        "Our e-commerce service is designed for businesses that need a distinctive storefront, stronger shopping UX, and a platform that can grow with their products and customers.",
       items: [
-        "Brands launching a new online store.",
-        "Businesses redesigning an outdated e-commerce website.",
-        "Stores with traffic but weak conversion performance.",
-        "Product-based brands that need better mobile shopping UX.",
-        "Growing catalogs that need clearer product structure and easier management.",
+        "Brands launching a new Shopify store.",
+        "Businesses moving beyond a generic Shopify theme.",
+        "Existing stores that need a stronger design and shopping experience.",
+        "Product-based brands focused on mobile commerce and conversion.",
+        "Growing stores that need scalable collections and content structures.",
       ],
     },
+
     benefits: {
       eyebrow: "Benefits",
-      title: "An online store built to improve trust, flow, and conversion.",
+      title: "A stronger storefront from discovery to checkout.",
       description:
-        "A strong e-commerce website should make it easy for customers to discover products, understand value, and complete purchases without unnecessary friction.",
+        "Every part of the shopping experience should help customers find the right product, understand its value, and move confidently toward purchase.",
       items: [
         {
+          title: "Distinctive Brand Experience",
+          text: "Move beyond generic store templates with a storefront shaped around your brand identity and product positioning.",
+        },
+        {
           title: "Better Product Discovery",
-          text: "Clear navigation, product hierarchy, and collection structure help customers find what they need faster.",
+          text: "Thoughtful navigation, collections, product hierarchy, and merchandising help customers find relevant products faster.",
         },
         {
-          title: "Stronger Purchase Confidence",
-          text: "Better product pages, visuals, messaging, and layout help reduce hesitation before checkout.",
+          title: "Mobile-First Shopping",
+          text: "Responsive layouts, touch-friendly interactions, and focused shopping flows create a stronger experience on mobile devices.",
         },
         {
-          title: "Cleaner Mobile Experience",
-          text: "Responsive design and mobile-first thinking make shopping easier on the devices customers use most.",
-        },
-        {
-          title: "Scalable Store Foundation",
-          text: "Your store is structured so products, pages, and features can grow without creating unnecessary complexity.",
+          title: "Built to Grow",
+          text: "Flexible product, collection, content, and theme structures make it easier to expand the store as the business grows.",
         },
       ],
     },
+
     process: {
       eyebrow: "Process",
-      title:
-        "A practical workflow built around conversion and maintainability.",
+      title: "From store strategy to a polished shopping experience.",
       items: [
         {
           step: "01",
           title: "Store Strategy",
-          text: "We define your product structure, customer journey, brand positioning, and the buying experience your store needs.",
+          text: "We define your products, collections, customer journey, brand positioning, and the commercial goals behind the storefront.",
         },
         {
           step: "02",
-          title: "UX Planning",
-          text: "We shape navigation, product discovery, product detail pages, cart behavior, and checkout flow with clarity in mind.",
+          title: "UX & Visual Direction",
+          text: "We plan navigation, product discovery, product pages, cart behavior, and the visual language of the shopping experience.",
         },
         {
           step: "03",
-          title: "Design & Build",
-          text: "We design and develop a responsive storefront with strong technical foundations and clean commerce UX execution.",
+          title: "Shopify Development",
+          text: "We build and customize the storefront using Shopify, Liquid, reusable sections, dynamic content, and responsive commerce components.",
         },
         {
           step: "04",
-          title: "Launch & Optimize",
-          text: "We test the experience thoroughly and prepare the store for real customer use, performance, and future improvements.",
+          title: "Testing & Launch",
+          text: "We test responsive behavior, product flows, cart interactions, content, and storefront performance before preparing the store for launch.",
         },
       ],
     },
+
     selectedWork: {
       eyebrow: "Selected Work",
-      title: "Commerce-related projects with practical execution.",
+      title: "E-commerce experiences built for real shopping journeys.",
       description:
-        "Examples that show how product presentation, usability, technical structure, and business logic come together.",
+        "Explore projects where brand direction, product presentation, commerce UX, and technical execution come together.",
       portfolioCta: "View all projects",
     },
+
     whyBravix: {
       eyebrow: "Why Bravix",
-      title: "Commerce work approached with restraint and strategic clarity.",
+      title: "Custom commerce without unnecessary complexity.",
       items: [
-        "We focus on cleaner buying flows instead of overloaded store pages.",
-        "We design for trust, readability, product clarity, and mobile behavior.",
-        "We build with future maintenance, catalog growth, and scaling in mind.",
-        "We care about how the store feels to customers as much as how it functions.",
+        "We combine brand-focused design with practical e-commerce UX.",
+        "We customize Shopify beyond the limitations of generic storefront templates.",
+        "We design around product discovery, mobile behavior, and purchase confidence.",
+        "We build reusable structures that make future products and content easier to manage.",
       ],
     },
+
     relatedInsights: {
       eyebrow: "Related Insights",
       title: "Helpful articles on conversion, UX, and website growth.",
@@ -500,48 +507,55 @@ export const enServices: ServicePagesBySlug = {
         "building-design-systems-that-scale",
       ],
     },
+
     faq: {
       eyebrow: "FAQ",
-      title: "Things clients often ask about e-commerce work.",
+      title: "Things clients often ask about e-commerce and Shopify.",
       items: [
         {
-          question: "Do you build complete online stores?",
+          question: "Do you build complete Shopify stores?",
           answer:
-            "Yes. We can support store structure, interface design, development, product page design, and buying flow across the full e-commerce experience.",
+            "Yes. We can handle storefront strategy, design, Shopify setup, theme customization, product and collection structure, responsive development, and shopping UX.",
         },
         {
-          question: "Can you improve an existing e-commerce website?",
+          question: "Do you use ready-made Shopify themes?",
           answer:
-            "Yes. We can redesign product pages, improve conversion flow, modernize the storefront, and improve the customer journey.",
+            "We can work with an existing theme when it makes sense, but we customize the storefront around the brand rather than leaving it as a standard template experience.",
         },
         {
-          question: "Do you work on mobile-first shopping experiences?",
+          question: "Can you customize Shopify themes with Liquid?",
           answer:
-            "Yes. Mobile behavior is a key part of how we shape the layout, navigation, product pages, and purchase flow.",
+            "Yes. We develop and customize Shopify themes using Liquid, reusable sections, dynamic content, and tailored storefront components.",
         },
         {
-          question: "Can you help improve product page conversion?",
+          question: "Can you improve an existing Shopify store?",
           answer:
-            "Yes. We can improve product page structure, visual hierarchy, trust signals, product information, and calls to action.",
+            "Yes. We can redesign the storefront, improve product and collection pages, refine navigation, customize theme sections, and improve the overall shopping experience.",
         },
         {
-          question: "Can the store be built to scale with more products later?",
+          question: "Do you build mobile-first shopping experiences?",
           answer:
-            "Yes. We plan product structure, content organization, and technical foundations so the store can grow over time.",
+            "Yes. Mobile behavior is considered throughout navigation, product discovery, product pages, cart interactions, and the wider purchase journey.",
         },
         {
-          question: "Do you include SEO structure for e-commerce pages?",
+          question: "Can my Shopify store scale as I add more products?",
           answer:
-            "Yes. We can support clean metadata, semantic headings, internal linking opportunities, performance improvements, and structured page organization.",
+            "Yes. We structure collections, product content, reusable sections, and storefront architecture so the store remains manageable as the catalog grows.",
+        },
+        {
+          question: "Do you include SEO structure?",
+          answer:
+            "Yes. We can support metadata, semantic page structure, internal linking, image optimization, performance improvements, and other technical foundations for e-commerce SEO.",
         },
       ],
     },
+
     finalCta: {
-      eyebrow: "Let’s Sell Better",
+      eyebrow: "Let’s Build Your Store",
       title:
-        "Need an e-commerce website that feels stronger and converts more clearly?",
+        "Ready for an online store that looks distinctive and shops effortlessly?",
       description:
-        "We can help build a premium online store that improves trust, usability, product clarity, and long-term flexibility.",
+        "Whether you are launching a new Shopify store or improving an existing storefront, we can create a commerce experience built around your brand, products, and customers.",
       button: "Start Your Store Project",
     },
   },

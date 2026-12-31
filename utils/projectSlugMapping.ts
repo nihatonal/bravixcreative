@@ -48,4 +48,39 @@ export const projectSlugMapping: Record<string, Record<Locale, string>> = {
     en: "mira-bistro-digital-restaurant-system",
     ru: "tsifrovaya-restorannaya-sistema-mira-bistro",
   },
+  "1010": {
+    tr: "erzenler-et-sofrasi-dijital-restoran-sistemi",
+    en: "erzenler-et-sofrasi-digital-restaurant-system",
+    ru: "tsifrovaya-restorannaya-sistema-erzenler-et-sofrasi",
+  },
+  "1011": {
+    tr: "lumea-premium-shopify-cilt-bakim-magazasi",
+    en: "lumea-premium-shopify-skincare-store",
+    ru: "lumea-premium-shopify-magazin-kosmetiki",
+  },
+  "1012": {
+    tr: "lumbia-shopify-fashion-store",
+    en: "lumbia-shopify-fashion-store",
+    ru: "lumbia-shopify-fashion-store",
+  },
+  "1013": {
+    tr: "bravix-resource-vault",
+    en: "bravix-resource-vault",
+    ru: "bravix-resource-vault",
+  },
+  "1014": {
+    tr: "yetis-ajans-event-workforce-platform",
+    en: "yetis-ajans-event-workforce-platform",
+    ru: "yetis-ajans-event-workforce-platform",
+  },
+  "1015": {
+    en: "filodesk-fleet-finance-management",
+    tr: "filodesk-nakliye-filo-finans-yonetimi",
+    ru: "filodesk-upravlenie-logistikoy-i-finansami",
+  },
+  "1016": {
+  tr: "suul-premium-shopify-kore-kozmetik-magazasi",
+  en: "suul-premium-korean-beauty-shopify-store",
+  ru: "suul-premium-shopify-magazin-koreyskoy-kosmetiki",
+},
 };

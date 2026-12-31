@@ -16,7 +16,7 @@ export default function ServiceDetailTemplate({
   locale,
   t,
   caseStudies,
-  relatedPosts
+  relatedPosts,
 }: Props) {
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -88,7 +88,7 @@ export default function ServiceDetailTemplate({
                 </Link>
 
                 <Link
-                  href={`/${locale}/projects`}
+                  href={`/${locale}/${locale === "en" ? "projects" : locale === "tr" ? "projeler" : "proekty"}`}
                   className="inline-flex items-center justify-center rounded-full border border-bvs-logoText/15 bg-white/70 px-6 py-3 text-sm font-medium text-bvs-logoText transition hover:bg-white"
                 >
                   {t.hero.secondaryCta}
@@ -387,10 +387,11 @@ export default function ServiceDetailTemplate({
               {t.faq.items.map((item, index) => (
                 <details
                   key={item.question}
-                  className={`group px-6 py-6 md:px-8 ${index !== t.faq.items.length - 1
-                    ? "border-b border-[#E7DBD0]"
-                    : ""
-                    }`}
+                  className={`group px-6 py-6 md:px-8 ${
+                    index !== t.faq.items.length - 1
+                      ? "border-b border-[#E7DBD0]"
+                      : ""
+                  }`}
                 >
                   <summary className="cursor-pointer list-none text-lg font-medium tracking-[-0.01em] text-bvs-logoText">
                     {item.question}
@@ -419,7 +420,6 @@ export default function ServiceDetailTemplate({
             </p>
 
             <div className="mt-10">
-
               <Link
                 href="#contact"
                 className="inline-flex items-center justify-center rounded-full bg-[#FFF8F1] px-7 py-3.5 text-sm font-medium text-bvs-logoText transition hover:bg-white"
