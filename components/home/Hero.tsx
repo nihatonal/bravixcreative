@@ -4,6 +4,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowUpRight, Code2, Layers3, ShoppingBag } from "lucide-react";
 import { getPortfolioCardProjects } from "@/lib/portfolio";
 import HeroButtons from "../HeroButtons";
+import { getProjectPath } from "@/lib/project-routes";
 
 const HERO_PROJECT_IDS = {
   primary: "1016",
@@ -13,26 +14,25 @@ const HERO_PROJECT_IDS = {
 };
 
 export default async function Hero() {
-  const locale = await getLocale();
+  const locale = (await getLocale()) as "tr" | "en" | "ru";
   const t = await getTranslations("hero");
 
   const projects = getPortfolioCardProjects(locale);
 
   const primary = projects.find(
-    (project) => String(project.id) === HERO_PROJECT_IDS.primary
+    (project) => String(project.id) === HERO_PROJECT_IDS.primary,
   );
 
   const secondary = projects.find(
-    (project) => String(project.id) === HERO_PROJECT_IDS.secondary
+    (project) => String(project.id) === HERO_PROJECT_IDS.secondary,
   );
 
   const ecommerce = projects.find(
-    (project) => String(project.id) === HERO_PROJECT_IDS.ecommerce
+    (project) => String(project.id) === HERO_PROJECT_IDS.ecommerce,
   );
 
   const showcaseProjects = [primary, secondary, ecommerce].filter(
-    (project): project is NonNullable<typeof project> =>
-      project !== undefined
+    (project): project is NonNullable<typeof project> => project !== undefined,
   );
 
   const capabilities = [
@@ -58,7 +58,6 @@ export default async function Hero() {
 
       <div className="mx-auto max-w-[1440px] px-6 pb-10 pt-28 md:px-10 lg:px-16 lg:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
-
           {/* Left content */}
           <div className="hero-enter min-w-0">
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-[#d9c9b7] bg-white/70 px-4 py-2 text-xs font-semibold tracking-wider text-[#806343]">
@@ -72,9 +71,7 @@ export default async function Hero() {
 
             <h1 className="max-w-3xl text-[clamp(2.6rem,4.5vw,4.8rem)] font-extrabold leading-[1.08] tracking-[-0.055em] text-[#292521]">
               {t("title.part1")}{" "}
-              <span className="text-[#b67c3c]">
-                {t("title.part2")}
-              </span>{" "}
+              <span className="text-[#b67c3c]">{t("title.part2")}</span>{" "}
               {t("title.part3")}
             </h1>
 
@@ -100,7 +97,6 @@ export default async function Hero() {
           {/* Project showcase */}
           <div className="hero-enter-delayed relative min-w-0">
             <div className="rounded-[28px] border border-[#ded5ca] bg-white/60 p-3 shadow-[0_25px_80px_-30px_rgba(65,45,25,0.3)] backdrop-blur-sm md:p-4">
-
               <div className="mb-4 flex items-center justify-between px-2">
                 <div className="flex items-center gap-2">
                   <span className="h-2 w-2 rounded-full bg-[#b67c3c]" />
@@ -110,20 +106,16 @@ export default async function Hero() {
                   </span>
                 </div>
 
-                <span className="text-xs text-[#96897b]">
-                  BRAVIX®
-                </span>
+                <span className="text-xs text-[#96897b]">BRAVIX®</span>
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 {showcaseProjects.map((project, index) => (
                   <Link
                     key={project.id}
-                    href={`/${locale}/projects/${project.slug}`}
+                    href={getProjectPath(locale, project.slug)}
                     className={`group relative block overflow-hidden rounded-2xl bg-[#e9e2d9] ${
-                      index === 0
-                        ? "col-span-2 aspect-[16/9]"
-                        : "aspect-[4/3]"
+                      index === 0 ? "col-span-2 aspect-[16/9]" : "aspect-[4/3]"
                     }`}
                   >
                     <Image
